@@ -1,15 +1,21 @@
 {
-  "back": { "label": "Back", "href": "/product" },
+  "back": {
+    "label": "Back",
+    "href": "/product"
+  },
   "badge": "Products",
   "related": {
     "badge": "Relatable Products",
-    "viewAll": { "label": "View All", "href": "/product" }
+    "viewAll": {
+      "label": "View All",
+      "href": "/product"
+    }
   },
   "products": {
     "kiwi": {
       "name": "Kiwi",
       "summary": "Our fresh Iranian Kiwis are carefully selected for their vibrant green flesh, juicy texture, and naturally balanced sweet-tart flavour. Sourced from trusted growers in Iran, they are handled with care to preserve their freshness and quality. Perfect for enjoying fresh, adding to fruit bowls and salads, or blending into refreshing smoothies.",
-      "origin": "Iran",
+      "origin": "Iran, Chile",
       "availability": {
         "label": "Seasonal",
         "note": "( Typically available from November to February )"
@@ -35,12 +41,12 @@
         "title": "Availability",
         "body": "Kiwi is a seasonal fruit, with availability depending on the growing and harvesting season in its country of origin. Our Iranian kiwis are generally available from late autumn through winter, with peak availability typically during November to February. Availability may vary slightly each year based on harvest conditions, crop quality, and supply."
       },
-      "related": ["cherry", "apple", "apricot", "kiwi"]
+      "related": ["pineapple", "passion-fruit", "anjeer", "green-badam"]
     },
     "cherry": {
       "name": "Cherry",
       "summary": "Our fresh cherries are chosen for their deep colour, firm bite, and bright sweet flavour. Sourced from trusted growers, they are packed with care so they arrive ready for fresh snacking and seasonal displays.",
-      "origin": "Turkey",
+      "origin": "Iran, USA, Himachal Pradesh, Kashmir",
       "availability": {
         "label": "Seasonal",
         "note": "( Typically available from May to August )"
@@ -61,12 +67,12 @@
         "title": "Availability",
         "body": "Cherries are a seasonal fruit. Availability follows the harvest in the country of origin and can shift slightly each year with crop conditions and supply."
       },
-      "related": ["kiwi", "apple", "apricot", "cherry"]
+      "related": ["misri-cherry", "black-plum", "apricot", "plum"]
     },
     "apple": {
       "name": "Red Apple",
       "summary": "Our red apples are selected for their crisp bite, balanced sweetness, and reliable quality. Grown with care and handled to stay fresh, they suit everyday eating, fruit bowls, and retail displays.",
-      "origin": "Kashmir",
+      "origin": "Iran, Turkey, Italy and 9 more",
       "availability": {
         "label": "Seasonal",
         "note": "( Typically available from September to March )"
@@ -87,12 +93,17 @@
         "title": "Availability",
         "body": "Red apples follow the harvest season in their growing region. Peak supply is typically through autumn and winter, and availability can vary with crop quality and demand."
       },
-      "related": ["cherry", "kiwi", "apricot", "apple"]
+      "related": [
+        "pink-lady-apple",
+        "fuji-apple",
+        "queen-apple",
+        "jonaprince-apple"
+      ]
     },
     "apricot": {
       "name": "Apricot",
       "summary": "Our apricots are chosen for their golden colour, soft aroma, and sweet-tart taste. They are handled carefully from harvest so the fruit stays fresh for eating and seasonal displays.",
-      "origin": "Turkey",
+      "origin": "Iran",
       "availability": {
         "label": "Seasonal",
         "note": "( Typically available from May to July )"
@@ -113,15 +124,15 @@
         "title": "Availability",
         "body": "Apricots have a short seasonal window. Supply depends on the harvest in the country of origin and can vary year to year with growing conditions."
       },
-      "related": ["cherry", "apple", "kiwi", "apricot"]
+      "related": ["black-plum", "cherry", "plum", "peach"]
     },
     "orange": {
       "name": "Orange",
       "summary": "Our oranges are selected for their bright colour, juicy segments, and lively citrus flavour. Sourced from trusted growers, they are packed to keep their freshness for juicing and fresh eating.",
-      "origin": "Australia",
+      "origin": "Maharashtra, Rajasthan",
       "availability": {
         "label": "Seasonal",
-        "note": "( Typically available from June to October )"
+        "note": "( Typically available from November to February )"
       },
       "bestFor": "Juicing, fresh eating & fruit displays",
       "hero": {
@@ -139,7 +150,1818 @@
         "title": "Availability",
         "body": "Oranges follow the harvest season of their growing region. Peak months depend on origin, and supply can shift slightly with crop conditions each year."
       },
-      "related": ["apple", "kiwi", "cherry", "orange"]
+      "related": ["mandarin", "citrus", "grapefruit", "kodagu-orange"]
+    },
+    "gala-apple": {
+      "name": "Gala Apple",
+      "summary": "Our Gala apples are selected for their thin red-striped skin, crisp bite and mild, honeyed sweetness. One of the most popular eating apples, and a favourite with children. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Turkey, Italy, Chile and 8 more",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, lunch boxes & fruit salads",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Gala apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Gala Apple",
+        "body": "Gala apples provide dietary fibre and vitamin C, most of it in and just under the skin. Their natural sweetness makes them an easy everyday snack with no added sugar.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Gala Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "queen-apple",
+        "jonaprince-apple",
+        "shimla-apple",
+        "kulu-delicious-apple"
+      ]
+    },
+    "green-apple": {
+      "name": "Green Apple",
+      "summary": "Our green apples are selected for their bright green skin, firm flesh and sharp, refreshing tartness. They hold their shape well when cooked, so they suit the kitchen as much as the fruit bowl. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Turkey, Italy, USA and 3 more",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juicing, salads & baking",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Green apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Green Apple",
+        "body": "Green apples are a source of dietary fibre and vitamin C, and are slightly lower in sugar than most red varieties. Their crisp, tart flesh is refreshing eaten fresh or juiced.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Green Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["apple", "gala-apple", "pink-lady-apple", "fuji-apple"]
+    },
+    "pink-lady-apple": {
+      "name": "Pink Lady Apple",
+      "summary": "Our Pink Lady apples are selected for their pink blush over a green-yellow skin, very firm crunch and sweet-tart flavour. The flesh is slow to brown once cut, which makes them good for platters. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Turkey, USA, New Zealand",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, fruit platters & salads",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Pink Lady apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Pink Lady Apple",
+        "body": "Pink Lady apples provide dietary fibre and vitamin C. Their dense, juicy flesh makes for a filling snack with a lively balance of sugar and acidity.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Pink Lady Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["apple", "gala-apple", "green-apple", "fuji-apple"]
+    },
+    "fuji-apple": {
+      "name": "Fuji Apple",
+      "summary": "Our Fuji apples are selected for their dense, juicy flesh and some of the highest natural sweetness of any apple. They store well and keep their crunch for a long time. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "USA",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, fruit bowls & juicing",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Fuji apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Fuji Apple",
+        "body": "Fuji apples provide dietary fibre and vitamin C along with plenty of natural sweetness. They are a satisfying fresh snack and need no added sugar when juiced.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Fuji Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "jonaprince-apple",
+        "shimla-apple",
+        "kulu-delicious-apple",
+        "apple"
+      ]
+    },
+    "queen-apple": {
+      "name": "Queen Apple",
+      "summary": "Our Queen apples are selected for their deep crimson skin, crisp texture and full, sweet flavour. A New Zealand variety bred from Gala and Splendour. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "New Zealand",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, gifting & fruit displays",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Queen apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Queen Apple",
+        "body": "Queen apples provide dietary fibre and vitamin C. Low in acidity and naturally sweet, they are an easy apple to enjoy fresh.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Queen Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "jonaprince-apple",
+        "shimla-apple",
+        "kulu-delicious-apple",
+        "apple"
+      ]
+    },
+    "jonaprince-apple": {
+      "name": "Jonaprince Apple",
+      "summary": "Our Jonaprince apples are selected for their large size, deep red colour and juicy, sweet flavour with a light tang. A red sport of Jonagold, widely grown in Polish orchards. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Poland",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, baking & juicing",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Jonaprince apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Jonaprince Apple",
+        "body": "Jonaprince apples provide dietary fibre and vitamin C. Their size and juiciness make them equally good for eating fresh, baking and pressing.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Jonaprince Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["apple", "gala-apple", "green-apple", "pink-lady-apple"]
+    },
+    "shimla-apple": {
+      "name": "Shimla Apple",
+      "summary": "Our Shimla apples are selected for their red-streaked skin, crisp flesh and the clean sweetness of hill-grown fruit. They come from orchards in the hills of Himachal Pradesh. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Himachal Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from July to October )"
+      },
+      "bestFor": "Fresh eating, fruit bowls & juicing",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Shimla apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Shimla Apple",
+        "body": "Shimla apples provide dietary fibre and vitamin C. Picked in the cool Himachal hills, they are a familiar everyday fruit across India.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Shimla Apple is a seasonal fruit. Typically available from July to October, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": [
+        "queen-apple",
+        "jonaprince-apple",
+        "kulu-delicious-apple",
+        "apple"
+      ]
+    },
+    "kulu-delicious-apple": {
+      "name": "Apple Kulu Delicious",
+      "summary": "Our Kulu Delicious apples are selected for their deep red skin, tall Delicious shape and sweet, aromatic flesh. A Red Delicious type grown in mountain orchards. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Kashmir",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from August to November )"
+      },
+      "bestFor": "Fresh eating, gifting & fruit displays",
+      "hero": {
+        "src": "/apple.png",
+        "alt": "Kulu Delicious apples",
+        "width": 648,
+        "height": 482
+      },
+      "benefits": {
+        "title": "Health Benefits of Apple Kulu Delicious",
+        "body": "Kulu Delicious apples provide dietary fibre and vitamin C. Their sweet, mild flesh is best enjoyed fresh.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Apple Kulu Delicious is a seasonal fruit. Typically available from August to November, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["jonaprince-apple", "shimla-apple", "apple", "gala-apple"]
+    },
+    "red-globe-grape": {
+      "name": "Red Globe Grape",
+      "summary": "Our Red Globe grapes are selected for their very large, round berries, firm skin and mild sweetness. The berries are seeded and hold well on the bunch, so they travel and display well. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Chile, USA, China, Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, fruit platters & displays",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Red Globe Grape",
+        "body": "Red Globe grapes provide natural sugars for quick energy, along with vitamin K and the plant pigments that give red grapes their colour. Their high water content makes them refreshing.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Red Globe Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "black-grape",
+        "dilkhush-grape",
+        "rose-grape",
+        "green-globe-grape"
+      ]
+    },
+    "green-globe-grape": {
+      "name": "Green Globe Grape",
+      "summary": "Our Green Globe grapes are selected for their large, pale green berries, crisp skin and light, fresh sweetness. A bold, seeded table grape that shows well on a platter. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "China",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, fruit platters & displays",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Green Globe Grape",
+        "body": "Green Globe grapes provide natural sugars, vitamin K and plenty of water. They are a light, refreshing fruit to eat fresh.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Green Globe Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "seedless-black-grape",
+        "seedless-white-grape",
+        "black-grape",
+        "dilkhush-grape"
+      ]
+    },
+    "black-seedless-flame-grape": {
+      "name": "Black Seedless Flame Grape",
+      "summary": "Our black seedless Flame grapes are selected for their dark, firm berries, crisp bite and rich sweetness with no seeds. Easy to eat straight from the bunch. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "China",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, lunch boxes & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Black Seedless Flame Grape",
+        "body": "Black grapes contain anthocyanins, the pigments behind their dark skin, along with vitamin K and natural sugars. Being seedless, they are a simple snack for all ages.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Black Seedless Flame Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "red-globe-grape",
+        "green-globe-grape",
+        "rose-seedless-flame-grape",
+        "seedless-black-grape"
+      ]
+    },
+    "rose-seedless-flame-grape": {
+      "name": "Rose Seedless Flame Grape",
+      "summary": "Our rose seedless Flame grapes are selected for their rosy-red colour, crunchy texture and sweet, seedless flesh. A dependable everyday table grape. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "China",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, lunch boxes & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Rose Seedless Flame Grape",
+        "body": "Red seedless grapes provide natural sugars, vitamin K and coloured plant pigments. Sweet and seedless, they are easy to snack on and to add to salads.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Rose Seedless Flame Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "seedless-white-grape",
+        "black-grape",
+        "dilkhush-grape",
+        "rose-grape"
+      ]
+    },
+    "seedless-black-grape": {
+      "name": "Seedless Black Grapes",
+      "summary": "Our seedless black grapes are selected for their long, dark berries, thin skin and deep sweetness. Grown in the vineyards of western and southern India. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra, Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from January to April )"
+      },
+      "bestFor": "Fresh eating, juicing & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Seedless Black Grapes",
+        "body": "Black grapes contain anthocyanins along with vitamin K and natural sugars. Seedless and sweet, they are popular for both eating fresh and juicing.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Seedless Black Grapes is a seasonal fruit. Typically available from January to April, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": [
+        "dilkhush-grape",
+        "rose-grape",
+        "red-globe-grape",
+        "green-globe-grape"
+      ]
+    },
+    "seedless-white-grape": {
+      "name": "Seedless White Grapes",
+      "summary": "Our seedless white grapes are selected for their pale green berries, thin skin and clean, sweet flavour. India's best-known table grape, from the vineyards of Maharashtra and Karnataka. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra, Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from January to April )"
+      },
+      "bestFor": "Fresh eating, lunch boxes & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Seedless White Grapes",
+        "body": "Green seedless grapes provide natural sugars, vitamin K and plenty of water. They are a light, refreshing snack with no seeds to deal with.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Seedless White Grapes is a seasonal fruit. Typically available from January to April, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": [
+        "black-seedless-flame-grape",
+        "rose-seedless-flame-grape",
+        "seedless-black-grape",
+        "black-grape"
+      ]
+    },
+    "black-grape": {
+      "name": "Black Grape",
+      "summary": "Our black grapes are selected for their dark, bloom-covered berries and rich, juicy sweetness. A seeded grape with a fuller, more traditional flavour. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & juicing",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Black Grape",
+        "body": "Black grapes contain anthocyanins along with vitamin K and natural sugars. Their juicy flesh is refreshing fresh and makes a deep-coloured juice.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Black Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "green-globe-grape",
+        "black-seedless-flame-grape",
+        "rose-seedless-flame-grape",
+        "seedless-black-grape"
+      ]
+    },
+    "dilkhush-grape": {
+      "name": "Dilkhush Grape",
+      "summary": "Our Dilkhush grapes are selected for their long, pale amber-green berries and gentle sweetness. A selection of Anab-e-Shahi grown around Bengaluru. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & fruit platters",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Dilkhush Grape",
+        "body": "Dilkhush grapes provide natural sugars, vitamin K and plenty of water, making them a light and refreshing fresh fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Dilkhush Grape is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "red-globe-grape",
+        "green-globe-grape",
+        "black-seedless-flame-grape",
+        "rose-seedless-flame-grape"
+      ]
+    },
+    "rose-grape": {
+      "name": "Rose Grapes",
+      "summary": "Our rose grapes are selected for their small pink-purple berries and sweet, lightly musky flavour. A traditional South Indian grape, also sold as paneer grapes. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & juicing",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Rose Grapes",
+        "body": "Rose grapes provide natural sugars and coloured plant pigments, with plenty of water. They are widely enjoyed fresh and as juice.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Rose Grapes is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "seedless-white-grape",
+        "black-grape",
+        "dilkhush-grape",
+        "red-globe-grape"
+      ]
+    },
+    "plum": {
+      "name": "Plum",
+      "summary": "Our plums are selected for their smooth, deep-coloured skin and juicy flesh that balances sweet and tart. They are picked firm and ripen to full flavour at room temperature. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Chile, USA, China and 4 more",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, desserts & preserves",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Plum",
+        "body": "Plums provide vitamin C, vitamin K and dietary fibre, along with the plant pigments that colour their skin. Juicy and low in calories, they are a refreshing seasonal fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Plum is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["apricot", "peach", "misri-cherry", "black-plum"]
+    },
+    "peach": {
+      "name": "Peach",
+      "summary": "Our peaches are selected for their soft, velvety skin, fragrant aroma and sweet, juicy flesh. Grown in the cool hill orchards of north India. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Himachal Pradesh, Kashmir",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from May to July )"
+      },
+      "bestFor": "Fresh eating, desserts & shakes",
+      "hero": {
+        "src": "/apricot.png",
+        "alt": "Peaches",
+        "width": 1024,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Peach",
+        "body": "Peaches provide vitamin C, vitamin A and dietary fibre. Their high water content makes them a light, refreshing summer fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Peach is a seasonal fruit. Typically available from May to July, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["misri-cherry", "black-plum", "cherry", "apricot"]
+    },
+    "misri-cherry": {
+      "name": "Misri Cherry",
+      "summary": "Our Misri cherries are selected for their bright red skin, firm flesh and notably sweet flavour. Misri is one of Kashmir's best-loved cherry varieties; the name means sugar candy. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Kashmir",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from May to June )"
+      },
+      "bestFor": "Fresh eating & desserts",
+      "hero": {
+        "src": "/cherry.png",
+        "alt": "Misri cherries",
+        "width": 1024,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Misri Cherry",
+        "body": "Cherries provide vitamin C, fibre and anthocyanins, the pigments behind their red colour. Misri cherries are especially sweet, so they are best enjoyed fresh.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Misri Cherry is a seasonal fruit. Typically available from May to June, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["apricot", "plum", "peach", "black-plum"]
+    },
+    "black-plum": {
+      "name": "Black Plums (Njaval Pazham)",
+      "summary": "Our black plums are selected for their glossy purple-black skin and juicy flesh that is sweet, tangy and lightly astringent. Known as jamun in the north and njaval pazham in Kerala, it is a short-season favourite. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from May to July )"
+      },
+      "bestFor": "Fresh eating with a pinch of salt & juices",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Black Plums (Njaval Pazham)",
+        "body": "Jamun provides vitamin C, iron and anthocyanins, which give it its deep purple colour. It is a traditional summer fruit across India.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Black Plums (Njaval Pazham) is a seasonal fruit. Typically available from May to July, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["cherry", "apricot", "plum", "peach"]
+    },
+    "blueberry": {
+      "name": "Blue Berry",
+      "summary": "Our blueberries are selected for their firm, plump berries with a dusty bloom and sweet, gently tart flavour. Packed in punnets so they arrive unbruised and ready to eat. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Chile, Peru",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, breakfast bowls, baking & smoothies",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Blue Berry",
+        "body": "Blueberries provide vitamin C, vitamin K, manganese and dietary fibre, and are rich in anthocyanins. They are an easy way to add colour and nutrients to breakfast or dessert.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Blue Berry is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["strawberry", "green-apple", "pink-lady-apple", "fuji-apple"]
+    },
+    "strawberry": {
+      "name": "Strawberry",
+      "summary": "Our strawberries are selected for their bright red colour, sweet aroma and juicy, lightly tart flesh. Grown in the cool hills around Mahabaleshwar. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from November to March )"
+      },
+      "bestFor": "Fresh eating, desserts, shakes & jams",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Strawberry",
+        "body": "Strawberries are rich in vitamin C and also provide manganese, folate and fibre. They are low in calories and naturally sweet.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Strawberry is a seasonal fruit. Typically available from November to March, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["blueberry", "gala-apple", "green-apple", "pink-lady-apple"]
+    },
+    "red-beauty-pear": {
+      "name": "Red Beauty Pear",
+      "summary": "Our Red Beauty pears are selected for their deep red skin, buttery texture and sweet, juicy flesh. Their colour makes them stand out in any fruit display. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Chile, South Africa",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, cheese boards & salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Red Beauty Pear",
+        "body": "Pears are a good source of dietary fibre and also provide vitamin C and potassium. Eaten with the skin, a pear is a filling and gentle fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Red Beauty Pear is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["sabarjilli", "red-pear", "green-pear", "packham-pear"]
+    },
+    "red-pear": {
+      "name": "Red Pear",
+      "summary": "Our red pears are selected for their maroon-red skin and smooth, sweet flesh that turns juicy as it ripens. They are ready to eat when the neck gives slightly to the touch. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "USA, Himachal Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, salads & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Red Pear",
+        "body": "Pears are a good source of dietary fibre and also provide vitamin C and potassium. Their soft, juicy flesh is easy to enjoy at any age.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Red Pear is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["red-beauty-pear", "green-pear", "packham-pear", "sabarjilli"]
+    },
+    "green-pear": {
+      "name": "Green Pear",
+      "summary": "Our green pears are selected for their green skin, fine-grained flesh and mellow sweetness. They ripen from crisp to soft and juicy at room temperature. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Chile, USA, China and 2 more",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, salads & poaching",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Green Pear",
+        "body": "Pears are a good source of dietary fibre and also provide vitamin C and potassium. Most of the fibre is in the skin, so they are best eaten unpeeled.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Green Pear is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["packham-pear", "sabarjilli", "red-beauty-pear", "red-pear"]
+    },
+    "packham-pear": {
+      "name": "Packham Pear",
+      "summary": "Our Packham pears are selected for their green, slightly bumpy skin, white flesh and plenty of juice. A classic variety that stores well and sweetens as it ripens. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "South Africa",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juicing & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Packham Pear",
+        "body": "Packham pears are a good source of dietary fibre and also provide vitamin C and potassium. Ripe fruit is very juicy and naturally sweet.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Packham Pear is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["green-pear", "sabarjilli", "red-beauty-pear", "red-pear"]
+    },
+    "sabarjilli": {
+      "name": "Sabarjilli Fruit",
+      "summary": "Our sabarjilli are selected for their firm, crisp flesh and mild, refreshing sweetness. Sabarjilli is the local name for the country pear grown in the southern hills. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & juicing",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Sabarjilli Fruit",
+        "body": "Sabarjilli provides dietary fibre, vitamin C and potassium. Crisp and juicy, it is a refreshing seasonal fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Sabarjilli Fruit is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["red-pear", "green-pear", "packham-pear", "red-beauty-pear"]
+    },
+    "mandarin": {
+      "name": "Mandarin",
+      "summary": "Our mandarins are selected for their loose, easy-peel skin, tender segments and bright sweetness. Small enough to carry anywhere and simple to peel. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "USA, China, Australia, South Africa",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, lunch boxes & juicing",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Mandarins",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Mandarin",
+        "body": "Mandarins are rich in vitamin C and also provide fibre and carotenoids. Easy to peel and share, they are a convenient everyday citrus.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Mandarin is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["grapefruit", "kodagu-orange", "mosambi", "kinnow"]
+    },
+    "citrus": {
+      "name": "Citrus",
+      "summary": "Our citrus fruits are selected for their bright skin, heavy juice content and balanced sweet-sharp flavour. The range covers Navel oranges for eating and Valencia oranges for juicing. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Australia, Egypt, South Africa",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Juicing, fresh eating & fruit displays",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Navel and Valencia oranges",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Citrus",
+        "body": "Oranges are well known for vitamin C and also provide fibre, folate and potassium. Navels are seedless and easy to segment, while Valencias give plenty of juice.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Citrus is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["orange", "mandarin", "grapefruit", "kodagu-orange"]
+    },
+    "grapefruit": {
+      "name": "Grape Fruit",
+      "summary": "Our grapefruit are selected for their large size, juicy segments and a distinctive bittersweet tang. A refreshing citrus that is at its best served chilled. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Egypt",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Breakfast, juicing & salads",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Grapefruit",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Grape Fruit",
+        "body": "Grapefruit is rich in vitamin C and has a high water content with few calories. Pink and red types also contain lycopene. Grapefruit can interact with some medicines, so people on medication should check with their doctor.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Grape Fruit is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["mandarin", "citrus", "kodagu-orange", "mosambi"]
+    },
+    "kodagu-orange": {
+      "name": "Orange (Kodagu)",
+      "summary": "Our Kodagu oranges are selected for their greenish-orange skin, loose peel and a lively sweet-sour taste. Also called the Coorg mandarin, it is grown among the coffee estates of Kodagu. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from November to February )"
+      },
+      "bestFor": "Fresh eating & juicing",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Kodagu oranges",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Orange (Kodagu)",
+        "body": "Kodagu oranges are rich in vitamin C and also provide fibre. Their sweet-sour juice is especially refreshing.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Orange (Kodagu) is a seasonal fruit. Typically available from November to February, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["citrus", "grapefruit", "mosambi", "kinnow"]
+    },
+    "mosambi": {
+      "name": "Mosambi",
+      "summary": "Our mosambi are selected for their green-yellow skin and mild, sweet juice with very little acidity. Mosambi, or sweet lime, is India's favourite juicing citrus. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Andhra Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Juicing & fresh eating",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Mosambi, or sweet lime",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Mosambi",
+        "body": "Mosambi is a good source of vitamin C and has a high water content. Its gentle, low-acid juice is a popular way to stay refreshed in hot weather.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Mosambi is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["orange", "mandarin", "citrus", "grapefruit"]
+    },
+    "kinnow": {
+      "name": "Kinnow",
+      "summary": "Our kinnow are selected for their deep orange skin, very high juice content and rich sweet-tangy flavour. A mandarin hybrid that thrives in the winters of Punjab and Rajasthan. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Rajasthan, Punjab",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from December to February )"
+      },
+      "bestFor": "Juicing & fresh eating",
+      "hero": {
+        "src": "/orange.png",
+        "alt": "Kinnow mandarins",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Kinnow",
+        "body": "Kinnow is rich in vitamin C and also provides fibre and potassium. It gives a great deal of juice, which makes it a winter staple.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Kinnow is a seasonal fruit. Typically available from December to February, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["citrus", "grapefruit", "kodagu-orange", "mosambi"]
+    },
+    "red-dragon-fruit": {
+      "name": "Red Dragon",
+      "summary": "Our red dragon fruit are selected for their vivid pink skin and striking magenta flesh dotted with tiny seeds. Its taste is mild and lightly sweet, with a texture close to kiwi. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Vietnam, Maharashtra, Karnataka, Kerala",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, smoothie bowls & juices",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Red Dragon",
+        "body": "Dragon fruit provides dietary fibre, vitamin C and magnesium. The red-fleshed type also contains betalains, the pigments behind its colour.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Red Dragon is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["papaya", "amla", "pineapple", "passion-fruit"]
+    },
+    "white-dragon-fruit": {
+      "name": "White Dragon",
+      "summary": "Our white dragon fruit are selected for their bright pink skin and white flesh speckled with small black seeds. Refreshing and gently sweet, it is at its best served chilled. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Vietnam",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, fruit salads & smoothies",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of White Dragon",
+        "body": "Dragon fruit provides dietary fibre, vitamin C and magnesium. It is light, hydrating and low in calories.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "White Dragon is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["rambutan", "mangosteen", "sweet-tamarind", "persimmon"]
+    },
+    "yellow-dragon-fruit": {
+      "name": "Yellow Dragon",
+      "summary": "Our yellow dragon fruit are selected for their golden skin and translucent white flesh. It is the sweetest of the dragon fruits. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Vietnam",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Yellow Dragon",
+        "body": "Yellow dragon fruit provides dietary fibre, vitamin C and magnesium. Its seeds and flesh are rich in fibre.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Yellow Dragon is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["persimmon", "avocado", "anar", "apple-ber"]
+    },
+    "longan": {
+      "name": "Longan",
+      "summary": "Our longan are selected for their thin tan shell, translucent flesh and sweet, floral flavour. A close relative of lychee, sold on the stem. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Thailand",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Longan",
+        "body": "Longan is a good source of vitamin C and also provides potassium. Its juicy flesh is a naturally sweet treat.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Longan is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "green-badam",
+        "kiwi",
+        "red-dragon-fruit",
+        "white-dragon-fruit"
+      ]
+    },
+    "rambutan": {
+      "name": "Rambutan",
+      "summary": "Our rambutan are selected for their soft red spines, juicy translucent flesh and sweet, mildly acidic taste. The hairy shell peels away easily to reveal the fruit. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Malaysia, Kerala",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & fruit platters",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Rambutan",
+        "body": "Rambutan provides vitamin C along with small amounts of copper, manganese and fibre. It is a juicy, refreshing tropical fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Rambutan is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["anjeer", "green-badam", "kiwi", "red-dragon-fruit"]
+    },
+    "mangosteen": {
+      "name": "Mangosteen",
+      "summary": "Our mangosteen are selected for their thick purple rind and snow-white segments with a delicate sweet-tangy flavour. Often called the queen of fruits. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Malaysia, Kerala",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Mangosteen",
+        "body": "Mangosteen provides vitamin C, folate and fibre, and its rind is known for plant compounds called xanthones. The soft white segments are a light, fragrant treat.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Mangosteen is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["sapota", "papaya", "amla", "pineapple"]
+    },
+    "white-guava": {
+      "name": "Guava White",
+      "summary": "Our white guavas are selected for their pale green skin, creamy white flesh and sweet, fragrant flavour. Good eaten crisp or left to soften. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Thailand, Maharashtra",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, with salt and chilli & juices",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Guava White",
+        "body": "Guava is one of the richest fruit sources of vitamin C and is also high in dietary fibre. It is a filling, nutritious everyday fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Guava White is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["guava", "pink-guava", "red-guava", "custard-apple"]
+    },
+    "guava": {
+      "name": "Guava",
+      "summary": "Our guavas are selected for their light green skin, strong aroma and sweet flesh with a gentle crunch. A year-round staple of Indian fruit stalls. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & chutneys",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Guava",
+        "body": "Guava is one of the richest fruit sources of vitamin C and is also high in dietary fibre. It is a filling, nutritious everyday fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Guava is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["pink-guava", "red-guava", "white-guava", "dates-red"]
+    },
+    "pink-guava": {
+      "name": "Guava Pink",
+      "summary": "Our pink guavas are selected for their pale skin, soft pink flesh and sweet, perfumed flavour. Their colour and aroma make them a favourite for juice. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Guava Pink",
+        "body": "Pink guava is rich in vitamin C and fibre, and its pink flesh also contains lycopene.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Guava Pink is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["white-guava", "guava", "red-guava", "green-apple"]
+    },
+    "red-guava": {
+      "name": "Guava Red",
+      "summary": "Our red guavas are selected for their deep red-pink flesh, strong fragrance and rich sweetness. As striking when cut as they are fragrant. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Guava Red",
+        "body": "Red guava is rich in vitamin C and fibre, and its coloured flesh contains lycopene.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Guava Red is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["guava", "pink-guava", "white-guava", "rose-grape"]
+    },
+    "sweet-tamarind": {
+      "name": "Sweet Tamarind",
+      "summary": "Our sweet tamarind are selected for their brittle brown pods and soft, sticky pulp that tastes sweet, not sour. Eaten straight from the pod as a snack. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Thailand",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Snacking, drinks & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Sweet Tamarind",
+        "body": "Tamarind pulp provides magnesium, potassium, iron and fibre. Sweet tamarind is naturally high in sugar, so a few pods go a long way.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Sweet Tamarind is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["rambutan", "mangosteen", "persimmon", "avocado"]
+    },
+    "persimmon": {
+      "name": "Persimmon (Kaka Fruit)",
+      "summary": "Our persimmons are selected for their glossy orange skin and honey-sweet flesh. Also known as kaka fruit, it can be eaten firm and crisp or soft and jelly-like. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Spain, Himachal Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, salads & desserts",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Persimmon (Kaka Fruit)",
+        "body": "Persimmons are rich in vitamin A and vitamin C and provide dietary fibre and manganese. Their natural sweetness needs nothing added.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Persimmon (Kaka Fruit) is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["mangosteen", "sweet-tamarind", "avocado", "anar"]
+    },
+    "avocado": {
+      "name": "Avocado",
+      "summary": "Our avocados are selected for their creamy, buttery flesh and mild, nutty flavour. They are supplied firm and ripen at room temperature in a few days. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Mexico, Karnataka, Tamil Nadu, Kerala",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Toast, salads, guacamole & shakes",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Avocado",
+        "body": "Avocados provide monounsaturated fats, fibre, potassium, folate and vitamin K. Their creamy flesh is filling and works in both savoury and sweet dishes.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Avocado is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["sapota", "papaya", "amla", "pineapple"]
+    },
+    "anar": {
+      "name": "Anar",
+      "summary": "Our pomegranates are selected for their leathery red skin packed with juicy, ruby-red arils. Anar is the Hindi name for pomegranate; ours are sweet with soft seeds. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra, Karnataka, Gujarat, Rajasthan",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juicing & salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Anar",
+        "body": "Pomegranate provides vitamin C, vitamin K, folate and fibre, and is rich in polyphenols. The arils make a refreshing juice with no added sugar.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Anar is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["anjeer", "green-badam", "kiwi", "red-dragon-fruit"]
+    },
+    "golden-custard-apple": {
+      "name": "Golden Custard Apple",
+      "summary": "Our golden custard apples are selected for their large size, fewer seeds and thick, creamy, very sweet pulp. An improved sitaphal variety that keeps longer than the traditional fruit. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, ice creams & shakes",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Golden Custard Apple",
+        "body": "Custard apple provides vitamin C, vitamin B6, potassium and fibre. Its rich pulp is naturally very sweet.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Golden Custard Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "custard-apple",
+        "jonaprince-apple",
+        "shimla-apple",
+        "kulu-delicious-apple"
+      ]
+    },
+    "custard-apple": {
+      "name": "Custard Apple (Sithafal)",
+      "summary": "Our custard apples are selected for their knobbly green skin and soft, fragrant, custard-like pulp. Known as sithafal or sitaphal, it is eaten with a spoon once ripe. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from August to November )"
+      },
+      "bestFor": "Fresh eating, ice creams & shakes",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Custard Apple (Sithafal)",
+        "body": "Custard apple provides vitamin C, vitamin B6, potassium and fibre. Its rich pulp is naturally very sweet.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Custard Apple (Sithafal) is a seasonal fruit. Typically available from August to November, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["golden-custard-apple", "plum", "peach", "misri-cherry"]
+    },
+    "apple-ber": {
+      "name": "Apple Ber",
+      "summary": "Our apple ber are selected for their smooth green skin, crisp white flesh and light sweetness. It looks like a small green apple and is a large variety of ber, the Indian jujube. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Maharashtra, Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from December to March )"
+      },
+      "bestFor": "Fresh eating & snacking with salt",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Apple Ber",
+        "body": "Apple ber is a good source of vitamin C and provides fibre with very few calories. It is a crunchy, refreshing winter snack.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Apple Ber is a seasonal fruit. Typically available from December to March, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["persimmon", "avocado", "anar", "morris-banana"]
+    },
+    "morris-banana": {
+      "name": "Morris Banana",
+      "summary": "Our Morris bananas are selected for their long, evenly yellow fingers and smooth, sweet flesh. Morris is the local name for the Cavendish-type green-ripening banana. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu",
+      "availability": {
+        "label": "Year-round",
+        "note": "( Supplied through the year )"
+      },
+      "bestFor": "Fresh eating, shakes & breakfast",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Morris Banana",
+        "body": "Bananas provide potassium, vitamin B6, vitamin C and fibre, along with natural sugars for quick energy.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Morris Banana is supplied through the year. Quality and quantity still follow the crop, so supply can tighten for short periods."
+      },
+      "related": [
+        "white-dragon-fruit",
+        "yellow-dragon-fruit",
+        "longan",
+        "rambutan"
+      ]
+    },
+    "mango": {
+      "name": "Mango",
+      "summary": "Our mangoes are selected for their golden flesh, rich aroma and full, honeyed sweetness. We supply the leading varieties of each growing region as they come into season. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu, Kerala and 2 more",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from March to July )"
+      },
+      "bestFor": "Fresh eating, shakes, desserts & juices",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Mango",
+        "body": "Mangoes are rich in vitamin C and vitamin A and also provide folate and fibre. They are the best-loved fruit of the Indian summer.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Mango is a seasonal fruit. Typically available from March to July, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["anar", "apple-ber", "morris-banana", "sapota"]
+    },
+    "watermelon-kiran": {
+      "name": "Watermelon (Kiran)",
+      "summary": "Our Kiran watermelons are selected for their dark green oblong shape, thin rind and crisp, deep-red flesh. Kiran is prized for its sweetness and its convenient size. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu, Andhra Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & fruit salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Watermelon (Kiran)",
+        "body": "Watermelon is more than 90% water and provides vitamin C, vitamin A and lycopene. It is one of the most refreshing fruits in hot weather.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Watermelon (Kiran) is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["yellow-watermelon", "shamam", "sabarjilli", "mandarin"]
+    },
+    "yellow-watermelon": {
+      "name": "Yellow Watermelon",
+      "summary": "Our yellow watermelons are selected for their bright yellow flesh and a honey-like sweetness. It looks like any watermelon from the outside and surprises once cut. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & fruit platters",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Yellow Watermelon",
+        "body": "Yellow watermelon is mostly water and provides vitamin C and vitamin A. It is a light, hydrating fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Yellow Watermelon is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["shamam", "watermelon-kiran", "packham-pear", "sabarjilli"]
+    },
+    "shamam": {
+      "name": "Shamam",
+      "summary": "Our shamam are selected for their netted skin, soft orange flesh and a sweet, musky aroma. Shamam is the local name for muskmelon. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, juices & shakes",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Shamam",
+        "body": "Muskmelon is rich in vitamin A and vitamin C, provides potassium and has a high water content. It is a cooling summer fruit.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Shamam is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": [
+        "yellow-watermelon",
+        "watermelon-kiran",
+        "black-grape",
+        "dilkhush-grape"
+      ]
+    },
+    "sapota": {
+      "name": "Sapota (Chikku)",
+      "summary": "Our sapota are selected for their thin brown skin and soft, grainy flesh with a malty, caramel-like sweetness. Also called chikku, it is eaten when fully soft. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, shakes & ice creams",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Sapota (Chikku)",
+        "body": "Sapota provides dietary fibre, vitamin C and natural sugars for energy. Its soft flesh is easy to eat for all ages.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Sapota (Chikku) is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["persimmon", "avocado", "anar", "apple-ber"]
+    },
+    "papaya": {
+      "name": "Papaya",
+      "summary": "Our papayas are selected for their orange-red flesh, soft texture and gentle sweetness. Available through the year and good at any meal. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Karnataka, Tamil Nadu",
+      "availability": {
+        "label": "Year-round",
+        "note": "( Supplied through the year )"
+      },
+      "bestFor": "Breakfast, fruit salads & juices",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Papaya",
+        "body": "Papaya is rich in vitamin C and vitamin A and provides folate and fibre. It also contains papain, a natural enzyme.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Papaya is supplied through the year. Quality and quantity still follow the crop, so supply can tighten for short periods."
+      },
+      "related": ["pineapple", "passion-fruit", "anjeer", "green-badam"]
+    },
+    "amla": {
+      "name": "Amla",
+      "summary": "Our amla are selected for their pale green, translucent skin and firm flesh with a sharp, sour-astringent taste. Amla, the Indian gooseberry, is used fresh, pickled and preserved. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Tamil Nadu",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from October to February )"
+      },
+      "bestFor": "Juices, pickles, chutneys & preserves",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Amla",
+        "body": "Amla is among the richest natural sources of vitamin C and also provides fibre. It has a long history of use in Indian kitchens.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Amla is a seasonal fruit. Typically available from October to February, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["apple-ber", "morris-banana", "mango", "sapota"]
+    },
+    "pineapple": {
+      "name": "Pineapple",
+      "summary": "Our pineapples are selected for their golden flesh, strong aroma and bright sweet-sharp flavour. Grown in Kerala, where the fruit is known for its fragrance. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Kerala",
+      "availability": {
+        "label": "Year-round",
+        "note": "( Supplied through the year )"
+      },
+      "bestFor": "Fresh eating, juices & cooking",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Pineapple",
+        "body": "Pineapple is rich in vitamin C and manganese and contains bromelain, a natural enzyme. Its juicy flesh is very refreshing.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Pineapple is supplied through the year. Quality and quantity still follow the crop, so supply can tighten for short periods."
+      },
+      "related": ["anjeer", "green-badam", "kiwi", "red-dragon-fruit"]
+    },
+    "passion-fruit": {
+      "name": "Passion Fruit",
+      "summary": "Our passion fruit are selected for their wrinkled shell and aromatic, tangy pulp full of crunchy seeds. Cut in half and scoop, or stir the pulp into a drink. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Kerala",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Juices, desserts & toppings",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Passion Fruit",
+        "body": "Passion fruit provides fibre, vitamin C and vitamin A. Its edible seeds add to the fibre content.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Passion Fruit is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["longan", "rambutan", "mangosteen", "sweet-tamarind"]
+    },
+    "dates-yellow-barhi": {
+      "name": "Dates Yellow Barhi",
+      "summary": "Our yellow Barhi dates are selected for their round golden fruit, crisp bite and a sweet, apple-like crunch. Barhi is eaten fresh at the firm, yellow stage, sold on the strand. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Gujarat, Rajasthan",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from June to August )"
+      },
+      "bestFor": "Fresh eating & snacking",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Dates Yellow Barhi",
+        "body": "Fresh dates provide natural sugars, fibre and potassium. At the crisp yellow stage they are lighter than dried dates.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Dates Yellow Barhi is a seasonal fruit. Typically available from June to August, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["dates-yellow", "dates-red", "mosambi", "kinnow"]
+    },
+    "dates-red": {
+      "name": "Dates Red",
+      "summary": "Our fresh red dates are selected for their glossy red skin, crunchy flesh and a sweet, lightly astringent taste. Harvested fresh from the date palms of Kutch. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Gujarat",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from June to August )"
+      },
+      "bestFor": "Fresh eating & snacking",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Dates Red",
+        "body": "Fresh dates provide natural sugars, fibre and potassium, making them an energy-giving seasonal snack.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Dates Red is a seasonal fruit. Typically available from June to August, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": [
+        "dates-yellow",
+        "dates-yellow-barhi",
+        "gala-apple",
+        "green-apple"
+      ]
+    },
+    "dates-yellow": {
+      "name": "Dates Yellow",
+      "summary": "Our fresh yellow dates are selected for their bright yellow skin and crisp, sweet flesh. Harvested fresh from the date palms of Kutch. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Gujarat",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from June to August )"
+      },
+      "bestFor": "Fresh eating & snacking",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Dates Yellow",
+        "body": "Fresh dates provide natural sugars, fibre and potassium, making them an energy-giving seasonal snack.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Dates Yellow is a seasonal fruit. Typically available from June to August, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": [
+        "dates-yellow-barhi",
+        "dates-red",
+        "seedless-white-grape",
+        "black-grape"
+      ]
+    },
+    "anjeer": {
+      "name": "Anjeer",
+      "summary": "Our anjeer are selected for their soft purple skin and sweet, jammy flesh filled with tiny seeds. Anjeer is the Hindi name for fig; ours are supplied fresh. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Himachal Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Depends on the harvest in each origin )"
+      },
+      "bestFor": "Fresh eating, desserts & salads",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Anjeer",
+        "body": "Figs provide dietary fibre, potassium, calcium and magnesium. Fresh figs are soft, sweet and delicate.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Anjeer is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
+      },
+      "related": ["avocado", "anar", "apple-ber", "morris-banana"]
+    },
+    "green-badam": {
+      "name": "Green Badam",
+      "summary": "Our green badam are selected for their fuzzy green hull and a tender, milky kernel. Green badam is the young almond, picked before the shell hardens. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+      "origin": "Himachal Pradesh",
+      "availability": {
+        "label": "Seasonal",
+        "note": "( Typically available from April to June )"
+      },
+      "bestFor": "Fresh eating with salt, salads & pickles",
+      "hero": {
+        "src": "/leaves.png",
+        "alt": "Green leaf",
+        "width": 1536,
+        "height": 1024
+      },
+      "benefits": {
+        "title": "Health Benefits of Green Badam",
+        "body": "Green almonds provide vitamin E, fibre and plant protein. They are a short-season delicacy from the hill orchards.",
+        "image": null
+      },
+      "season": {
+        "title": "Availability",
+        "body": "Green Badam is a seasonal fruit. Typically available from April to June, though the dates can shift a little each year with the weather and the crop."
+      },
+      "related": ["papaya", "amla", "pineapple", "passion-fruit"]
     }
   }
 }
