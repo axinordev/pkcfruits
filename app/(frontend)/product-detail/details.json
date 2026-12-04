@@ -162,10 +162,10 @@
       },
       "bestFor": "Fresh eating, lunch boxes & fruit salads",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/gala-apple.webp",
         "alt": "Gala apples",
-        "width": 648,
-        "height": 482
+        "width": 511,
+        "height": 506
       },
       "benefits": {
         "title": "Health Benefits of Gala Apple",
@@ -193,10 +193,10 @@
       },
       "bestFor": "Fresh eating, juicing, salads & baking",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/green-apple.webp",
         "alt": "Green apples",
-        "width": 648,
-        "height": 482
+        "width": 965,
+        "height": 722
       },
       "benefits": {
         "title": "Health Benefits of Green Apple",
@@ -219,10 +219,10 @@
       },
       "bestFor": "Fresh eating, fruit platters & salads",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/pink-lady-apple.webp",
         "alt": "Pink Lady apples",
-        "width": 648,
-        "height": 482
+        "width": 1000,
+        "height": 924
       },
       "benefits": {
         "title": "Health Benefits of Pink Lady Apple",
@@ -245,10 +245,10 @@
       },
       "bestFor": "Fresh eating, fruit bowls & juicing",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/fuji-apple.webp",
         "alt": "Fuji apples",
-        "width": 648,
-        "height": 482
+        "width": 593,
+        "height": 498
       },
       "benefits": {
         "title": "Health Benefits of Fuji Apple",
@@ -276,10 +276,10 @@
       },
       "bestFor": "Fresh eating, gifting & fruit displays",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/queen-apple.webp",
         "alt": "Queen apples",
-        "width": 648,
-        "height": 482
+        "width": 940,
+        "height": 578
       },
       "benefits": {
         "title": "Health Benefits of Queen Apple",
@@ -307,10 +307,10 @@
       },
       "bestFor": "Fresh eating, baking & juicing",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/jonaprince-apple.webp",
         "alt": "Jonaprince apples",
-        "width": 648,
-        "height": 482
+        "width": 551,
+        "height": 587
       },
       "benefits": {
         "title": "Health Benefits of Jonaprince Apple",
@@ -333,10 +333,10 @@
       },
       "bestFor": "Fresh eating, fruit bowls & juicing",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/shimla-apple.webp",
         "alt": "Shimla apples",
-        "width": 648,
-        "height": 482
+        "width": 1000,
+        "height": 952
       },
       "benefits": {
         "title": "Health Benefits of Shimla Apple",
@@ -364,10 +364,10 @@
       },
       "bestFor": "Fresh eating, gifting & fruit displays",
       "hero": {
-        "src": "/apple.png",
+        "src": "/products/kulu-delicious-apple.webp",
         "alt": "Kulu Delicious apples",
-        "width": 648,
-        "height": 482
+        "width": 454,
+        "height": 454
       },
       "benefits": {
         "title": "Health Benefits of Apple Kulu Delicious",
@@ -390,10 +390,10 @@
       },
       "bestFor": "Fresh eating, fruit platters & displays",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/red-globe-grape.webp",
+        "alt": "Red Globe grapes",
+        "width": 626,
+        "height": 643
       },
       "benefits": {
         "title": "Health Benefits of Red Globe Grape",
@@ -421,10 +421,10 @@
       },
       "bestFor": "Fresh eating, fruit platters & displays",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/green-globe-grape.webp",
+        "alt": "Green Globe grapes",
+        "width": 427,
+        "height": 360
       },
       "benefits": {
         "title": "Health Benefits of Green Globe Grape",
@@ -452,10 +452,10 @@
       },
       "bestFor": "Fresh eating, lunch boxes & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/black-seedless-flame-grape.webp",
+        "alt": "Black seedless grapes",
+        "width": 803,
+        "height": 612
       },
       "benefits": {
         "title": "Health Benefits of Black Seedless Flame Grape",
@@ -483,10 +483,10 @@
       },
       "bestFor": "Fresh eating, lunch boxes & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/rose-seedless-flame-grape.webp",
+        "alt": "Rose seedless grapes",
+        "width": 449,
+        "height": 525
       },
       "benefits": {
         "title": "Health Benefits of Rose Seedless Flame Grape",
@@ -514,10 +514,10 @@
       },
       "bestFor": "Fresh eating, juicing & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/seedless-black-grape.webp",
+        "alt": "Seedless black grapes",
+        "width": 453,
+        "height": 306
       },
       "benefits": {
         "title": "Health Benefits of Seedless Black Grapes",
@@ -545,10 +545,10 @@
       },
       "bestFor": "Fresh eating, lunch boxes & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/seedless-white-grape.webp",
+        "alt": "Seedless green grapes",
+        "width": 520,
+        "height": 342
       },
       "benefits": {
         "title": "Health Benefits of Seedless White Grapes",
@@ -576,10 +576,10 @@
       },
       "bestFor": "Fresh eating & juicing",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/black-grape.webp",
+        "alt": "Black grapes",
+        "width": 410,
+        "height": 300
       },
       "benefits": {
         "title": "Health Benefits of Black Grape",
@@ -607,10 +607,10 @@
       },
       "bestFor": "Fresh eating & fruit platters",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/dilkhush-grape.webp",
+        "alt": "Dilkhush grapes",
+        "width": 244,
+        "height": 143
       },
       "benefits": {
         "title": "Health Benefits of Dilkhush Grape",
@@ -638,10 +638,10 @@
       },
       "bestFor": "Fresh eating & juicing",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/rose-grape.webp",
+        "alt": "Rose grapes",
+        "width": 530,
+        "height": 328
       },
       "benefits": {
         "title": "Health Benefits of Rose Grapes",
@@ -669,10 +669,10 @@
       },
       "bestFor": "Fresh eating, desserts & preserves",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/plum.webp",
+        "alt": "Plums",
+        "width": 963,
+        "height": 1000
       },
       "benefits": {
         "title": "Health Benefits of Plum",
@@ -695,10 +695,10 @@
       },
       "bestFor": "Fresh eating, desserts & shakes",
       "hero": {
-        "src": "/apricot.png",
+        "src": "/products/peach.webp",
         "alt": "Peaches",
-        "width": 1024,
-        "height": 1024
+        "width": 502,
+        "height": 344
       },
       "benefits": {
         "title": "Health Benefits of Peach",
@@ -747,10 +747,10 @@
       },
       "bestFor": "Fresh eating with a pinch of salt & juices",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/black-plum.webp",
+        "alt": "Black plums, also called jamun",
+        "width": 554,
+        "height": 311
       },
       "benefits": {
         "title": "Health Benefits of Black Plums (Njaval Pazham)",
@@ -773,10 +773,10 @@
       },
       "bestFor": "Fresh eating, breakfast bowls, baking & smoothies",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/blueberry.webp",
+        "alt": "Blueberries",
+        "width": 447,
+        "height": 328
       },
       "benefits": {
         "title": "Health Benefits of Blue Berry",
@@ -825,10 +825,10 @@
       },
       "bestFor": "Fresh eating, cheese boards & salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/red-beauty-pear.webp",
+        "alt": "Red pears",
+        "width": 1000,
+        "height": 922
       },
       "benefits": {
         "title": "Health Benefits of Red Beauty Pear",
@@ -851,10 +851,10 @@
       },
       "bestFor": "Fresh eating, salads & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/red-pear.webp",
+        "alt": "Red pears",
+        "width": 902,
+        "height": 610
       },
       "benefits": {
         "title": "Health Benefits of Red Pear",
@@ -877,10 +877,10 @@
       },
       "bestFor": "Fresh eating, salads & poaching",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/green-pear.webp",
+        "alt": "Green pears",
+        "width": 913,
+        "height": 859
       },
       "benefits": {
         "title": "Health Benefits of Green Pear",
@@ -903,10 +903,10 @@
       },
       "bestFor": "Fresh eating, juicing & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/packham-pear.webp",
+        "alt": "Packham pears",
+        "width": 345,
+        "height": 355
       },
       "benefits": {
         "title": "Health Benefits of Packham Pear",
@@ -929,10 +929,10 @@
       },
       "bestFor": "Fresh eating & juicing",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/sabarjilli.webp",
+        "alt": "Sabarjilli, the South Indian hill pear",
+        "width": 843,
+        "height": 827
       },
       "benefits": {
         "title": "Health Benefits of Sabarjilli Fruit",
@@ -955,10 +955,10 @@
       },
       "bestFor": "Fresh eating, lunch boxes & juicing",
       "hero": {
-        "src": "/orange.png",
+        "src": "/products/mandarin.webp",
         "alt": "Mandarins",
-        "width": 1536,
-        "height": 1024
+        "width": 1000,
+        "height": 629
       },
       "benefits": {
         "title": "Health Benefits of Mandarin",
@@ -981,10 +981,10 @@
       },
       "bestFor": "Juicing, fresh eating & fruit displays",
       "hero": {
-        "src": "/orange.png",
+        "src": "/products/citrus.webp",
         "alt": "Navel and Valencia oranges",
-        "width": 1536,
-        "height": 1024
+        "width": 605,
+        "height": 550
       },
       "benefits": {
         "title": "Health Benefits of Citrus",
@@ -1033,10 +1033,10 @@
       },
       "bestFor": "Fresh eating & juicing",
       "hero": {
-        "src": "/orange.png",
+        "src": "/products/kodagu-orange.webp",
         "alt": "Kodagu oranges",
-        "width": 1536,
-        "height": 1024
+        "width": 844,
+        "height": 708
       },
       "benefits": {
         "title": "Health Benefits of Orange (Kodagu)",
@@ -1059,10 +1059,10 @@
       },
       "bestFor": "Juicing & fresh eating",
       "hero": {
-        "src": "/orange.png",
+        "src": "/products/mosambi.webp",
         "alt": "Mosambi, or sweet lime",
-        "width": 1536,
-        "height": 1024
+        "width": 598,
+        "height": 546
       },
       "benefits": {
         "title": "Health Benefits of Mosambi",
@@ -1085,10 +1085,10 @@
       },
       "bestFor": "Juicing & fresh eating",
       "hero": {
-        "src": "/orange.png",
+        "src": "/products/kinnow.webp",
         "alt": "Kinnow mandarins",
-        "width": 1536,
-        "height": 1024
+        "width": 452,
+        "height": 352
       },
       "benefits": {
         "title": "Health Benefits of Kinnow",
@@ -1111,10 +1111,10 @@
       },
       "bestFor": "Fresh eating, smoothie bowls & juices",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/red-dragon-fruit.webp",
+        "alt": "Red dragon fruit",
+        "width": 823,
+        "height": 730
       },
       "benefits": {
         "title": "Health Benefits of Red Dragon",
@@ -1137,10 +1137,10 @@
       },
       "bestFor": "Fresh eating, fruit salads & smoothies",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/white-dragon-fruit.webp",
+        "alt": "White dragon fruit",
+        "width": 842,
+        "height": 706
       },
       "benefits": {
         "title": "Health Benefits of White Dragon",
@@ -1189,10 +1189,10 @@
       },
       "bestFor": "Fresh eating & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/longan.webp",
+        "alt": "Longan",
+        "width": 545,
+        "height": 322
       },
       "benefits": {
         "title": "Health Benefits of Longan",
@@ -1246,10 +1246,10 @@
       },
       "bestFor": "Fresh eating & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/mangosteen.webp",
+        "alt": "Mangosteen",
+        "width": 932,
+        "height": 660
       },
       "benefits": {
         "title": "Health Benefits of Mangosteen",
@@ -1272,10 +1272,10 @@
       },
       "bestFor": "Fresh eating, with salt and chilli & juices",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/white-guava.webp",
+        "alt": "White guava",
+        "width": 1000,
+        "height": 875
       },
       "benefits": {
         "title": "Health Benefits of Guava White",
@@ -1298,10 +1298,10 @@
       },
       "bestFor": "Fresh eating, juices & chutneys",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/guava.webp",
+        "alt": "Guavas",
+        "width": 978,
+        "height": 704
       },
       "benefits": {
         "title": "Health Benefits of Guava",
@@ -1324,10 +1324,10 @@
       },
       "bestFor": "Fresh eating, juices & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/pink-guava.webp",
+        "alt": "Pink guava",
+        "width": 569,
+        "height": 475
       },
       "benefits": {
         "title": "Health Benefits of Guava Pink",
@@ -1350,10 +1350,10 @@
       },
       "bestFor": "Fresh eating, juices & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/red-guava.webp",
+        "alt": "Red guava",
+        "width": 1000,
+        "height": 790
       },
       "benefits": {
         "title": "Health Benefits of Guava Red",
@@ -1376,10 +1376,10 @@
       },
       "bestFor": "Snacking, drinks & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/sweet-tamarind.webp",
+        "alt": "Sweet tamarind pods",
+        "width": 1000,
+        "height": 572
       },
       "benefits": {
         "title": "Health Benefits of Sweet Tamarind",
@@ -1402,10 +1402,10 @@
       },
       "bestFor": "Fresh eating, salads & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/persimmon.webp",
+        "alt": "Persimmons",
+        "width": 975,
+        "height": 715
       },
       "benefits": {
         "title": "Health Benefits of Persimmon (Kaka Fruit)",
@@ -1428,10 +1428,10 @@
       },
       "bestFor": "Toast, salads, guacamole & shakes",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/avocado.webp",
+        "alt": "Avocados",
+        "width": 546,
+        "height": 528
       },
       "benefits": {
         "title": "Health Benefits of Avocado",
@@ -1454,10 +1454,10 @@
       },
       "bestFor": "Fresh eating, juicing & salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/anar.webp",
+        "alt": "Pomegranate",
+        "width": 526,
+        "height": 447
       },
       "benefits": {
         "title": "Health Benefits of Anar",
@@ -1480,10 +1480,10 @@
       },
       "bestFor": "Fresh eating, ice creams & shakes",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/golden-custard-apple.webp",
+        "alt": "Golden custard apple",
+        "width": 325,
+        "height": 324
       },
       "benefits": {
         "title": "Health Benefits of Golden Custard Apple",
@@ -1511,10 +1511,10 @@
       },
       "bestFor": "Fresh eating, ice creams & shakes",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/custard-apple.webp",
+        "alt": "Custard apple",
+        "width": 455,
+        "height": 395
       },
       "benefits": {
         "title": "Health Benefits of Custard Apple (Sithafal)",
@@ -1537,10 +1537,10 @@
       },
       "bestFor": "Fresh eating & snacking with salt",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/apple-ber.webp",
+        "alt": "Apple ber",
+        "width": 350,
+        "height": 282
       },
       "benefits": {
         "title": "Health Benefits of Apple Ber",
@@ -1563,10 +1563,10 @@
       },
       "bestFor": "Fresh eating, shakes & breakfast",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/morris-banana.webp",
+        "alt": "Bananas",
+        "width": 276,
+        "height": 198
       },
       "benefits": {
         "title": "Health Benefits of Morris Banana",
@@ -1594,10 +1594,10 @@
       },
       "bestFor": "Fresh eating, shakes, desserts & juices",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/mango.webp",
+        "alt": "Mangoes",
+        "width": 521,
+        "height": 385
       },
       "benefits": {
         "title": "Health Benefits of Mango",
@@ -1620,10 +1620,10 @@
       },
       "bestFor": "Fresh eating, juices & fruit salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/watermelon-kiran.webp",
+        "alt": "Kiran watermelon",
+        "width": 943,
+        "height": 682
       },
       "benefits": {
         "title": "Health Benefits of Watermelon (Kiran)",
@@ -1646,10 +1646,10 @@
       },
       "bestFor": "Fresh eating, juices & fruit platters",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/yellow-watermelon.webp",
+        "alt": "Yellow watermelon",
+        "width": 786,
+        "height": 749
       },
       "benefits": {
         "title": "Health Benefits of Yellow Watermelon",
@@ -1672,10 +1672,10 @@
       },
       "bestFor": "Fresh eating, juices & shakes",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/shamam.webp",
+        "alt": "Muskmelon",
+        "width": 498,
+        "height": 505
       },
       "benefits": {
         "title": "Health Benefits of Shamam",
@@ -1703,10 +1703,10 @@
       },
       "bestFor": "Fresh eating, shakes & ice creams",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/sapota.webp",
+        "alt": "Sapota",
+        "width": 361,
+        "height": 346
       },
       "benefits": {
         "title": "Health Benefits of Sapota (Chikku)",
@@ -1729,10 +1729,10 @@
       },
       "bestFor": "Breakfast, fruit salads & juices",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/papaya.webp",
+        "alt": "Papaya",
+        "width": 652,
+        "height": 696
       },
       "benefits": {
         "title": "Health Benefits of Papaya",
@@ -1755,10 +1755,10 @@
       },
       "bestFor": "Juices, pickles, chutneys & preserves",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/amla.webp",
+        "alt": "Amla, the Indian gooseberry",
+        "width": 375,
+        "height": 263
       },
       "benefits": {
         "title": "Health Benefits of Amla",
@@ -1781,10 +1781,10 @@
       },
       "bestFor": "Fresh eating, juices & cooking",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/pineapple.webp",
+        "alt": "Pineapple",
+        "width": 913,
+        "height": 1000
       },
       "benefits": {
         "title": "Health Benefits of Pineapple",
@@ -1807,10 +1807,10 @@
       },
       "bestFor": "Juices, desserts & toppings",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/passion-fruit.webp",
+        "alt": "Passion fruit",
+        "width": 534,
+        "height": 484
       },
       "benefits": {
         "title": "Health Benefits of Passion Fruit",
@@ -1833,10 +1833,10 @@
       },
       "bestFor": "Fresh eating & snacking",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/dates-yellow-barhi.webp",
+        "alt": "Fresh yellow Barhi dates",
+        "width": 587,
+        "height": 355
       },
       "benefits": {
         "title": "Health Benefits of Dates Yellow Barhi",
@@ -1859,10 +1859,10 @@
       },
       "bestFor": "Fresh eating & snacking",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/dates-red.webp",
+        "alt": "Fresh red dates",
+        "width": 620,
+        "height": 291
       },
       "benefits": {
         "title": "Health Benefits of Dates Red",
@@ -1921,10 +1921,10 @@
       },
       "bestFor": "Fresh eating, desserts & salads",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/anjeer.webp",
+        "alt": "Fresh figs",
+        "width": 480,
+        "height": 292
       },
       "benefits": {
         "title": "Health Benefits of Anjeer",
@@ -1947,10 +1947,10 @@
       },
       "bestFor": "Fresh eating with salt, salads & pickles",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/green-badam.webp",
+        "alt": "Green almonds",
+        "width": 1000,
+        "height": 746
       },
       "benefits": {
         "title": "Health Benefits of Green Badam",

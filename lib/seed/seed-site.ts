@@ -35,6 +35,25 @@ const placeholderProducts: Record<string, { country: string; origin: string }> =
     orange: { country: "Italy", origin: "Australia" },
   };
 
+/**
+ * Photos that stood in for products before each one had its own: the five
+ * original fruit photos and the leaf.
+ */
+const standInPhotos = new Set([
+  "/apple.png",
+  "/apricot.png",
+  "/cherry.png",
+  "/kiwi.png",
+  "/leaves.png",
+  "/orange.png",
+]);
+
+function isStandIn(image: unknown) {
+  if (!image || typeof image !== "object" || !("filename" in image))
+    return false;
+  return standInPhotos.has(`/${String(image.filename)}`);
+}
+
 function mimeType(filename: string) {
   const ext = path.extname(filename).toLowerCase();
   if (ext === ".png") return "image/png";
@@ -157,28 +176,45 @@ export async function seedSite(payload: Payload) {
     productIds.set(slug, saved.id);
     if (saved.created) created += 1;
 
-    const placeholder = placeholderProducts[slug];
-    if (saved.created || !placeholder) continue;
+    if (saved.created) continue;
     const existing = await payload.findByID({
       collection: "products",
       id: saved.id,
-      depth: 0,
+      depth: 1,
     });
-    const stillPlaceholder = (existing.placements ?? []).some(
-      (place) =>
-        place.category === "imported" && place.country === placeholder.country,
-    );
-    if (!stillPlaceholder) continue;
-    await payload.update({
-      collection: "products",
-      id: saved.id,
-      data: {
-        placements: placements as never,
-        ...(existing.origin === placeholder.origin && detail
-          ? { origin: detail.origin }
-          : {}),
-      },
-    });
+    const patch: Record<string, unknown> = {};
+
+    const placeholder = placeholderProducts[slug];
+    const stillPlaceholder =
+      placeholder &&
+      (existing.placements ?? []).some(
+        (place) =>
+          place.category === "imported" &&
+          place.country === placeholder.country,
+      );
+    if (stillPlaceholder) {
+      patch.placements = placements;
+      if (existing.origin === placeholder.origin && detail)
+        patch.origin = detail.origin;
+    }
+
+    // A product still showing a stand-in photo gets its own photo once the
+    // seed content has one. A photo an editor uploaded is never replaced.
+    if (isStandIn(existing.image) && !standInPhotos.has(fruit.image))
+      patch.image = await photo(fruit.image, fruit.alt);
+    if (
+      detail &&
+      isStandIn(existing.detailImage) &&
+      !standInPhotos.has(detail.hero.src)
+    )
+      patch.detailImage = await photo(detail.hero.src, detail.hero.alt);
+
+    if (Object.keys(patch).length > 0)
+      await payload.update({
+        collection: "products",
+        id: saved.id,
+        data: patch as never,
+      });
   }
 
   for (const [slug, detail] of Object.entries(details)) {

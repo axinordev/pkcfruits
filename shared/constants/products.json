@@ -44,136 +44,136 @@
     },
     "gala-apple": {
       "name": "Gala Apple",
-      "image": "/apple.png",
+      "image": "/products/gala-apple.webp",
       "alt": "Gala apples",
-      "width": 648,
-      "height": 482
+      "width": 511,
+      "height": 506
     },
     "green-apple": {
       "name": "Green Apple",
-      "image": "/apple.png",
+      "image": "/products/green-apple.webp",
       "alt": "Green apples",
-      "width": 648,
-      "height": 482
+      "width": 965,
+      "height": 722
     },
     "pink-lady-apple": {
       "name": "Pink Lady Apple",
-      "image": "/apple.png",
+      "image": "/products/pink-lady-apple.webp",
       "alt": "Pink Lady apples",
-      "width": 648,
-      "height": 482
+      "width": 1000,
+      "height": 924
     },
     "fuji-apple": {
       "name": "Fuji Apple",
-      "image": "/apple.png",
+      "image": "/products/fuji-apple.webp",
       "alt": "Fuji apples",
-      "width": 648,
-      "height": 482
+      "width": 593,
+      "height": 498
     },
     "queen-apple": {
       "name": "Queen Apple",
-      "image": "/apple.png",
+      "image": "/products/queen-apple.webp",
       "alt": "Queen apples",
-      "width": 648,
-      "height": 482
+      "width": 940,
+      "height": 578
     },
     "jonaprince-apple": {
       "name": "Jonaprince Apple",
-      "image": "/apple.png",
+      "image": "/products/jonaprince-apple.webp",
       "alt": "Jonaprince apples",
-      "width": 648,
-      "height": 482
+      "width": 551,
+      "height": 587
     },
     "shimla-apple": {
       "name": "Shimla Apple",
-      "image": "/apple.png",
+      "image": "/products/shimla-apple.webp",
       "alt": "Shimla apples",
-      "width": 648,
-      "height": 482
+      "width": 1000,
+      "height": 952
     },
     "kulu-delicious-apple": {
       "name": "Apple Kulu Delicious",
-      "image": "/apple.png",
+      "image": "/products/kulu-delicious-apple.webp",
       "alt": "Kulu Delicious apples",
-      "width": 648,
-      "height": 482
+      "width": 454,
+      "height": 454
     },
     "red-globe-grape": {
       "name": "Red Globe Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/red-globe-grape.webp",
+      "alt": "Red Globe grapes",
+      "width": 626,
+      "height": 643
     },
     "green-globe-grape": {
       "name": "Green Globe Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/green-globe-grape.webp",
+      "alt": "Green Globe grapes",
+      "width": 427,
+      "height": 360
     },
     "black-seedless-flame-grape": {
       "name": "Black Seedless Flame Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/black-seedless-flame-grape.webp",
+      "alt": "Black seedless grapes",
+      "width": 803,
+      "height": 612
     },
     "rose-seedless-flame-grape": {
       "name": "Rose Seedless Flame Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/rose-seedless-flame-grape.webp",
+      "alt": "Rose seedless grapes",
+      "width": 449,
+      "height": 525
     },
     "seedless-black-grape": {
       "name": "Seedless Black Grapes",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/seedless-black-grape.webp",
+      "alt": "Seedless black grapes",
+      "width": 453,
+      "height": 306
     },
     "seedless-white-grape": {
       "name": "Seedless White Grapes",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/seedless-white-grape.webp",
+      "alt": "Seedless green grapes",
+      "width": 520,
+      "height": 342
     },
     "black-grape": {
       "name": "Black Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/black-grape.webp",
+      "alt": "Black grapes",
+      "width": 410,
+      "height": 300
     },
     "dilkhush-grape": {
       "name": "Dilkhush Grape",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/dilkhush-grape.webp",
+      "alt": "Dilkhush grapes",
+      "width": 244,
+      "height": 143
     },
     "rose-grape": {
       "name": "Rose Grapes",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/rose-grape.webp",
+      "alt": "Rose grapes",
+      "width": 530,
+      "height": 328
     },
     "plum": {
       "name": "Plum",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/plum.webp",
+      "alt": "Plums",
+      "width": 963,
+      "height": 1000
     },
     "peach": {
       "name": "Peach",
-      "image": "/apricot.png",
+      "image": "/products/peach.webp",
       "alt": "Peaches",
-      "width": 1024,
-      "height": 1024
+      "width": 502,
+      "height": 344
     },
     "misri-cherry": {
       "name": "Misri Cherry",
@@ -184,17 +184,17 @@
     },
     "black-plum": {
       "name": "Black Plums (Njaval Pazham)",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/black-plum.webp",
+      "alt": "Black plums, also called jamun",
+      "width": 554,
+      "height": 311
     },
     "blueberry": {
       "name": "Blue Berry",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/blueberry.webp",
+      "alt": "Blueberries",
+      "width": 447,
+      "height": 328
     },
     "strawberry": {
       "name": "Strawberry",
@@ -205,52 +205,52 @@
     },
     "red-beauty-pear": {
       "name": "Red Beauty Pear",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/red-beauty-pear.webp",
+      "alt": "Red pears",
+      "width": 1000,
+      "height": 922
     },
     "red-pear": {
       "name": "Red Pear",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/red-pear.webp",
+      "alt": "Red pears",
+      "width": 902,
+      "height": 610
     },
     "green-pear": {
       "name": "Green Pear",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/green-pear.webp",
+      "alt": "Green pears",
+      "width": 913,
+      "height": 859
     },
     "packham-pear": {
       "name": "Packham Pear",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/packham-pear.webp",
+      "alt": "Packham pears",
+      "width": 345,
+      "height": 355
     },
     "sabarjilli": {
       "name": "Sabarjilli Fruit",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/sabarjilli.webp",
+      "alt": "Sabarjilli, the South Indian hill pear",
+      "width": 843,
+      "height": 827
     },
     "mandarin": {
       "name": "Mandarin",
-      "image": "/orange.png",
+      "image": "/products/mandarin.webp",
       "alt": "Mandarins",
-      "width": 1536,
-      "height": 1024
+      "width": 1000,
+      "height": 629
     },
     "citrus": {
       "name": "Citrus",
-      "image": "/orange.png",
+      "image": "/products/citrus.webp",
       "alt": "Navel and Valencia oranges",
-      "width": 1536,
-      "height": 1024
+      "width": 605,
+      "height": 550
     },
     "grapefruit": {
       "name": "Grape Fruit",
@@ -261,38 +261,38 @@
     },
     "kodagu-orange": {
       "name": "Orange (Kodagu)",
-      "image": "/orange.png",
+      "image": "/products/kodagu-orange.webp",
       "alt": "Kodagu oranges",
-      "width": 1536,
-      "height": 1024
+      "width": 844,
+      "height": 708
     },
     "mosambi": {
       "name": "Mosambi",
-      "image": "/orange.png",
+      "image": "/products/mosambi.webp",
       "alt": "Mosambi, or sweet lime",
-      "width": 1536,
-      "height": 1024
+      "width": 598,
+      "height": 546
     },
     "kinnow": {
       "name": "Kinnow",
-      "image": "/orange.png",
+      "image": "/products/kinnow.webp",
       "alt": "Kinnow mandarins",
-      "width": 1536,
-      "height": 1024
+      "width": 452,
+      "height": 352
     },
     "red-dragon-fruit": {
       "name": "Red Dragon",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/red-dragon-fruit.webp",
+      "alt": "Red dragon fruit",
+      "width": 823,
+      "height": 730
     },
     "white-dragon-fruit": {
       "name": "White Dragon",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/white-dragon-fruit.webp",
+      "alt": "White dragon fruit",
+      "width": 842,
+      "height": 706
     },
     "yellow-dragon-fruit": {
       "name": "Yellow Dragon",
@@ -303,10 +303,10 @@
     },
     "longan": {
       "name": "Longan",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/longan.webp",
+      "alt": "Longan",
+      "width": 545,
+      "height": 322
     },
     "rambutan": {
       "name": "Rambutan",
@@ -317,171 +317,171 @@
     },
     "mangosteen": {
       "name": "Mangosteen",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/mangosteen.webp",
+      "alt": "Mangosteen",
+      "width": 932,
+      "height": 660
     },
     "white-guava": {
       "name": "Guava White",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/white-guava.webp",
+      "alt": "White guava",
+      "width": 1000,
+      "height": 875
     },
     "guava": {
       "name": "Guava",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/guava.webp",
+      "alt": "Guavas",
+      "width": 978,
+      "height": 704
     },
     "pink-guava": {
       "name": "Guava Pink",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/pink-guava.webp",
+      "alt": "Pink guava",
+      "width": 569,
+      "height": 475
     },
     "red-guava": {
       "name": "Guava Red",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/red-guava.webp",
+      "alt": "Red guava",
+      "width": 1000,
+      "height": 790
     },
     "sweet-tamarind": {
       "name": "Sweet Tamarind",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/sweet-tamarind.webp",
+      "alt": "Sweet tamarind pods",
+      "width": 1000,
+      "height": 572
     },
     "persimmon": {
       "name": "Persimmon (Kaka Fruit)",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/persimmon.webp",
+      "alt": "Persimmons",
+      "width": 975,
+      "height": 715
     },
     "avocado": {
       "name": "Avocado",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/avocado.webp",
+      "alt": "Avocados",
+      "width": 546,
+      "height": 528
     },
     "anar": {
       "name": "Anar",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/anar.webp",
+      "alt": "Pomegranate",
+      "width": 526,
+      "height": 447
     },
     "golden-custard-apple": {
       "name": "Golden Custard Apple",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/golden-custard-apple.webp",
+      "alt": "Golden custard apple",
+      "width": 325,
+      "height": 324
     },
     "custard-apple": {
       "name": "Custard Apple (Sithafal)",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/custard-apple.webp",
+      "alt": "Custard apple",
+      "width": 455,
+      "height": 395
     },
     "apple-ber": {
       "name": "Apple Ber",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/apple-ber.webp",
+      "alt": "Apple ber",
+      "width": 350,
+      "height": 282
     },
     "morris-banana": {
       "name": "Morris Banana",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/morris-banana.webp",
+      "alt": "Bananas",
+      "width": 276,
+      "height": 198
     },
     "mango": {
       "name": "Mango",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/mango.webp",
+      "alt": "Mangoes",
+      "width": 521,
+      "height": 385
     },
     "watermelon-kiran": {
       "name": "Watermelon (Kiran)",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/watermelon-kiran.webp",
+      "alt": "Kiran watermelon",
+      "width": 943,
+      "height": 682
     },
     "yellow-watermelon": {
       "name": "Yellow Watermelon",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/yellow-watermelon.webp",
+      "alt": "Yellow watermelon",
+      "width": 786,
+      "height": 749
     },
     "shamam": {
       "name": "Shamam",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/shamam.webp",
+      "alt": "Muskmelon",
+      "width": 498,
+      "height": 505
     },
     "sapota": {
       "name": "Sapota (Chikku)",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/sapota.webp",
+      "alt": "Sapota",
+      "width": 361,
+      "height": 346
     },
     "papaya": {
       "name": "Papaya",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/papaya.webp",
+      "alt": "Papaya",
+      "width": 652,
+      "height": 696
     },
     "amla": {
       "name": "Amla",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/amla.webp",
+      "alt": "Amla, the Indian gooseberry",
+      "width": 375,
+      "height": 263
     },
     "pineapple": {
       "name": "Pineapple",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/pineapple.webp",
+      "alt": "Pineapple",
+      "width": 913,
+      "height": 1000
     },
     "passion-fruit": {
       "name": "Passion Fruit",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/passion-fruit.webp",
+      "alt": "Passion fruit",
+      "width": 534,
+      "height": 484
     },
     "dates-yellow-barhi": {
       "name": "Dates Yellow Barhi",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/dates-yellow-barhi.webp",
+      "alt": "Fresh yellow Barhi dates",
+      "width": 587,
+      "height": 355
     },
     "dates-red": {
       "name": "Dates Red",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/dates-red.webp",
+      "alt": "Fresh red dates",
+      "width": 620,
+      "height": 291
     },
     "dates-yellow": {
       "name": "Dates Yellow",
@@ -492,17 +492,17 @@
     },
     "anjeer": {
       "name": "Anjeer",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/anjeer.webp",
+      "alt": "Fresh figs",
+      "width": 480,
+      "height": 292
     },
     "green-badam": {
       "name": "Green Badam",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/green-badam.webp",
+      "alt": "Green almonds",
+      "width": 1000,
+      "height": 746
     }
   },
   "categories": [
