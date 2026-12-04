@@ -48,6 +48,9 @@ const standInPhotos = new Set([
   "/orange.png",
 ]);
 
+/** New address → the address the product was first seeded under. */
+const renamedProducts: Record<string, string> = { misri: "misri-cherry" };
+
 function isStandIn(image: unknown) {
   if (!image || typeof image !== "object" || !("filename" in image))
     return false;
@@ -134,6 +137,34 @@ export async function seedSite(payload: Payload) {
     if (existing.docs[0]) return { id: existing.docs[0].id, created: false };
     const created = await payload.create({ collection, data: data as never });
     return { id: created.id, created: true };
+  }
+
+  // A product whose name and address changed keeps its entry: the old one is
+  // renamed and given the new text, so the loop below does not add a twin.
+  for (const [slug, oldSlug] of Object.entries(renamedProducts)) {
+    const detail = details[slug as keyof typeof details];
+    const [current, old] = await Promise.all(
+      [slug, oldSlug].map((value) =>
+        payload.find({
+          collection: "products",
+          where: { slug: { equals: value } },
+          limit: 1,
+          depth: 0,
+        }),
+      ),
+    );
+    if (current.docs[0] || !old.docs[0] || !detail) continue;
+    await payload.update({
+      collection: "products",
+      id: old.docs[0].id,
+      data: {
+        name: detail.name,
+        slug,
+        summary: detail.summary,
+        bestFor: detail.bestFor,
+        benefits: detail.benefits.body,
+      },
+    });
   }
 
   const productIds = new Map<string, string>();

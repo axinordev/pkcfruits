@@ -175,12 +175,12 @@
       "width": 502,
       "height": 344
     },
-    "misri-cherry": {
-      "name": "Misri Cherry",
-      "image": "/cherry.png",
-      "alt": "Misri cherries",
-      "width": 1024,
-      "height": 1024
+    "misri": {
+      "name": "Misri",
+      "image": "/products/misri.webp",
+      "alt": "Misri fruit from Kashmir",
+      "width": 896,
+      "height": 583
     },
     "black-plum": {
       "name": "Black Plums (Njaval Pazham)",
@@ -198,10 +198,10 @@
     },
     "strawberry": {
       "name": "Strawberry",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/strawberry.webp",
+      "alt": "Strawberries",
+      "width": 947,
+      "height": 711
     },
     "red-beauty-pear": {
       "name": "Red Beauty Pear",
@@ -296,10 +296,10 @@
     },
     "yellow-dragon-fruit": {
       "name": "Yellow Dragon",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/yellow-dragon-fruit.webp",
+      "alt": "Yellow dragon fruit",
+      "width": 974,
+      "height": 919
     },
     "longan": {
       "name": "Longan",
@@ -310,10 +310,10 @@
     },
     "rambutan": {
       "name": "Rambutan",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/rambutan.webp",
+      "alt": "Rambutan",
+      "width": 515,
+      "height": 475
     },
     "mangosteen": {
       "name": "Mangosteen",
@@ -485,10 +485,10 @@
     },
     "dates-yellow": {
       "name": "Dates Yellow",
-      "image": "/leaves.png",
-      "alt": "Green leaf",
-      "width": 1536,
-      "height": 1024
+      "image": "/products/dates-yellow.webp",
+      "alt": "Fresh yellow dates",
+      "width": 489,
+      "height": 383
     },
     "anjeer": {
       "name": "Anjeer",
@@ -781,7 +781,7 @@
           "products": [
             "apple",
             "cherry",
-            "misri-cherry",
+            "misri",
             "kulu-delicious-apple",
             "plum",
             "peach"
