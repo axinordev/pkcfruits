@@ -20,6 +20,21 @@ import { footerContent } from "@/shared/constants/site";
 
 const details = detailsFile.products;
 
+/**
+ * The first five products were seeded with placeholder countries and a
+ * single origin. Each one is recognised by a country it was wrongly listed
+ * under, and then gets the real list. A product an editor has already
+ * corrected no longer matches and is left alone.
+ */
+const placeholderProducts: Record<string, { country: string; origin: string }> =
+  {
+    cherry: { country: "Turkey", origin: "Turkey" },
+    kiwi: { country: "Italy", origin: "Iran" },
+    apple: { country: "Mexico", origin: "Kashmir" },
+    apricot: { country: "Turkey", origin: "Turkey" },
+    orange: { country: "Italy", origin: "Australia" },
+  };
+
 function mimeType(filename: string) {
   const ext = path.extname(filename).toLowerCase();
   if (ext === ".png") return "image/png";
@@ -141,6 +156,29 @@ export async function seedSite(payload: Payload) {
     });
     productIds.set(slug, saved.id);
     if (saved.created) created += 1;
+
+    const placeholder = placeholderProducts[slug];
+    if (saved.created || !placeholder) continue;
+    const existing = await payload.findByID({
+      collection: "products",
+      id: saved.id,
+      depth: 0,
+    });
+    const stillPlaceholder = (existing.placements ?? []).some(
+      (place) =>
+        place.category === "imported" && place.country === placeholder.country,
+    );
+    if (!stillPlaceholder) continue;
+    await payload.update({
+      collection: "products",
+      id: saved.id,
+      data: {
+        placements: placements as never,
+        ...(existing.origin === placeholder.origin && detail
+          ? { origin: detail.origin }
+          : {}),
+      },
+    });
   }
 
   for (const [slug, detail] of Object.entries(details)) {

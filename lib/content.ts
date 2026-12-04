@@ -354,7 +354,7 @@ export const getProductsPage = cache(async () => {
     pageHeading("products-page"),
     payload.find({
       collection: "products",
-      limit: 100,
+      limit: 500,
       depth: 1,
       sort: "name",
     }),

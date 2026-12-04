@@ -41,6 +41,468 @@
       "alt": "Oranges",
       "width": 1536,
       "height": 1024
+    },
+    "gala-apple": {
+      "name": "Gala Apple",
+      "image": "/apple.png",
+      "alt": "Gala apples",
+      "width": 648,
+      "height": 482
+    },
+    "green-apple": {
+      "name": "Green Apple",
+      "image": "/apple.png",
+      "alt": "Green apples",
+      "width": 648,
+      "height": 482
+    },
+    "pink-lady-apple": {
+      "name": "Pink Lady Apple",
+      "image": "/apple.png",
+      "alt": "Pink Lady apples",
+      "width": 648,
+      "height": 482
+    },
+    "fuji-apple": {
+      "name": "Fuji Apple",
+      "image": "/apple.png",
+      "alt": "Fuji apples",
+      "width": 648,
+      "height": 482
+    },
+    "queen-apple": {
+      "name": "Queen Apple",
+      "image": "/apple.png",
+      "alt": "Queen apples",
+      "width": 648,
+      "height": 482
+    },
+    "jonaprince-apple": {
+      "name": "Jonaprince Apple",
+      "image": "/apple.png",
+      "alt": "Jonaprince apples",
+      "width": 648,
+      "height": 482
+    },
+    "shimla-apple": {
+      "name": "Shimla Apple",
+      "image": "/apple.png",
+      "alt": "Shimla apples",
+      "width": 648,
+      "height": 482
+    },
+    "kulu-delicious-apple": {
+      "name": "Apple Kulu Delicious",
+      "image": "/apple.png",
+      "alt": "Kulu Delicious apples",
+      "width": 648,
+      "height": 482
+    },
+    "red-globe-grape": {
+      "name": "Red Globe Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "green-globe-grape": {
+      "name": "Green Globe Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "black-seedless-flame-grape": {
+      "name": "Black Seedless Flame Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "rose-seedless-flame-grape": {
+      "name": "Rose Seedless Flame Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "seedless-black-grape": {
+      "name": "Seedless Black Grapes",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "seedless-white-grape": {
+      "name": "Seedless White Grapes",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "black-grape": {
+      "name": "Black Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "dilkhush-grape": {
+      "name": "Dilkhush Grape",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "rose-grape": {
+      "name": "Rose Grapes",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "plum": {
+      "name": "Plum",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "peach": {
+      "name": "Peach",
+      "image": "/apricot.png",
+      "alt": "Peaches",
+      "width": 1024,
+      "height": 1024
+    },
+    "misri-cherry": {
+      "name": "Misri Cherry",
+      "image": "/cherry.png",
+      "alt": "Misri cherries",
+      "width": 1024,
+      "height": 1024
+    },
+    "black-plum": {
+      "name": "Black Plums (Njaval Pazham)",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "blueberry": {
+      "name": "Blue Berry",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "strawberry": {
+      "name": "Strawberry",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "red-beauty-pear": {
+      "name": "Red Beauty Pear",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "red-pear": {
+      "name": "Red Pear",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "green-pear": {
+      "name": "Green Pear",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "packham-pear": {
+      "name": "Packham Pear",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "sabarjilli": {
+      "name": "Sabarjilli Fruit",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "mandarin": {
+      "name": "Mandarin",
+      "image": "/orange.png",
+      "alt": "Mandarins",
+      "width": 1536,
+      "height": 1024
+    },
+    "citrus": {
+      "name": "Citrus",
+      "image": "/orange.png",
+      "alt": "Navel and Valencia oranges",
+      "width": 1536,
+      "height": 1024
+    },
+    "grapefruit": {
+      "name": "Grape Fruit",
+      "image": "/orange.png",
+      "alt": "Grapefruit",
+      "width": 1536,
+      "height": 1024
+    },
+    "kodagu-orange": {
+      "name": "Orange (Kodagu)",
+      "image": "/orange.png",
+      "alt": "Kodagu oranges",
+      "width": 1536,
+      "height": 1024
+    },
+    "mosambi": {
+      "name": "Mosambi",
+      "image": "/orange.png",
+      "alt": "Mosambi, or sweet lime",
+      "width": 1536,
+      "height": 1024
+    },
+    "kinnow": {
+      "name": "Kinnow",
+      "image": "/orange.png",
+      "alt": "Kinnow mandarins",
+      "width": 1536,
+      "height": 1024
+    },
+    "red-dragon-fruit": {
+      "name": "Red Dragon",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "white-dragon-fruit": {
+      "name": "White Dragon",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "yellow-dragon-fruit": {
+      "name": "Yellow Dragon",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "longan": {
+      "name": "Longan",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "rambutan": {
+      "name": "Rambutan",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "mangosteen": {
+      "name": "Mangosteen",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "white-guava": {
+      "name": "Guava White",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "guava": {
+      "name": "Guava",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "pink-guava": {
+      "name": "Guava Pink",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "red-guava": {
+      "name": "Guava Red",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "sweet-tamarind": {
+      "name": "Sweet Tamarind",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "persimmon": {
+      "name": "Persimmon (Kaka Fruit)",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "avocado": {
+      "name": "Avocado",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "anar": {
+      "name": "Anar",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "golden-custard-apple": {
+      "name": "Golden Custard Apple",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "custard-apple": {
+      "name": "Custard Apple (Sithafal)",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "apple-ber": {
+      "name": "Apple Ber",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "morris-banana": {
+      "name": "Morris Banana",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "mango": {
+      "name": "Mango",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "watermelon-kiran": {
+      "name": "Watermelon (Kiran)",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "yellow-watermelon": {
+      "name": "Yellow Watermelon",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "shamam": {
+      "name": "Shamam",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "sapota": {
+      "name": "Sapota (Chikku)",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "papaya": {
+      "name": "Papaya",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "amla": {
+      "name": "Amla",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "pineapple": {
+      "name": "Pineapple",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "passion-fruit": {
+      "name": "Passion Fruit",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "dates-yellow-barhi": {
+      "name": "Dates Yellow Barhi",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "dates-red": {
+      "name": "Dates Red",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "dates-yellow": {
+      "name": "Dates Yellow",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "anjeer": {
+      "name": "Anjeer",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
+    },
+    "green-badam": {
+      "name": "Green Badam",
+      "image": "/leaves.png",
+      "alt": "Green leaf",
+      "width": 1536,
+      "height": 1024
     }
   },
   "categories": [
@@ -51,99 +513,150 @@
         {
           "id": "iran",
           "label": "Iran",
-          "products": ["cherry", "kiwi", "apple", "apricot"]
+          "products": ["apple", "kiwi", "cherry", "apricot"]
         },
         {
           "id": "turkey",
           "label": "Turkey",
-          "products": ["cherry", "apricot", "apple", "kiwi"]
+          "products": ["apple", "gala-apple", "green-apple", "pink-lady-apple"]
         },
         {
           "id": "italy",
           "label": "Italy",
-          "products": ["kiwi", "apple", "cherry", "orange"]
+          "products": ["apple", "gala-apple", "green-apple"]
         },
         {
           "id": "chile",
           "label": "Chile",
-          "products": ["apple", "kiwi", "cherry", "apricot"]
+          "products": [
+            "gala-apple",
+            "apple",
+            "kiwi",
+            "red-globe-grape",
+            "plum",
+            "blueberry",
+            "red-beauty-pear",
+            "green-pear"
+          ]
         },
         {
           "id": "usa",
           "label": "USA",
-          "products": ["apple", "cherry", "orange"]
+          "products": [
+            "apple",
+            "fuji-apple",
+            "pink-lady-apple",
+            "gala-apple",
+            "green-apple",
+            "plum",
+            "red-pear",
+            "green-pear",
+            "cherry",
+            "mandarin",
+            "red-globe-grape"
+          ]
         },
         {
           "id": "china",
           "label": "China",
-          "products": ["apple", "kiwi", "orange"]
+          "products": [
+            "mandarin",
+            "plum",
+            "red-globe-grape",
+            "green-pear",
+            "green-globe-grape",
+            "black-seedless-flame-grape",
+            "rose-seedless-flame-grape"
+          ]
         },
         {
           "id": "australia",
           "label": "Australia",
-          "products": ["orange", "apple", "kiwi"]
+          "products": ["citrus", "mandarin"]
         },
         {
           "id": "vietnam",
           "label": "Vietnam",
-          "products": ["orange", "kiwi"]
+          "products": [
+            "red-dragon-fruit",
+            "white-dragon-fruit",
+            "yellow-dragon-fruit"
+          ]
         },
         {
           "id": "thailand",
           "label": "Thailand",
-          "products": ["orange", "kiwi"]
+          "products": ["longan", "white-guava", "sweet-tamarind"]
         },
         {
           "id": "malaysia",
           "label": "Malaysia",
-          "products": ["orange"]
+          "products": ["rambutan", "mangosteen"]
         },
         {
           "id": "new-zealand",
           "label": "New Zealand",
-          "products": ["kiwi", "apple", "apricot"]
+          "products": ["gala-apple", "queen-apple", "pink-lady-apple", "apple"]
         },
         {
           "id": "serbia",
           "label": "Serbia",
-          "products": ["apple", "cherry", "apricot"]
+          "products": ["apple", "green-apple", "gala-apple"]
         },
         {
           "id": "poland",
           "label": "Poland",
-          "products": ["apple", "cherry"]
+          "products": ["apple", "green-apple", "gala-apple", "jonaprince-apple"]
         },
         {
           "id": "belgium",
           "label": "Belgium",
-          "products": ["apple", "cherry"]
+          "products": ["apple", "gala-apple"]
         },
-        { "id": "brazil", "label": "Brazil", "products": ["orange"] },
+        {
+          "id": "brazil",
+          "label": "Brazil",
+          "products": ["gala-apple"]
+        },
         {
           "id": "peru",
           "label": "Peru",
-          "products": ["kiwi", "orange"]
+          "products": ["blueberry"]
         },
         {
           "id": "spain",
           "label": "Spain",
-          "products": ["orange", "apricot", "cherry"]
+          "products": ["persimmon"]
         },
         {
           "id": "mexico",
           "label": "Mexico",
-          "products": ["orange", "apple"]
+          "products": ["avocado"]
         },
-        { "id": "egypt", "label": "Egypt", "products": ["orange"] },
+        {
+          "id": "egypt",
+          "label": "Egypt",
+          "products": ["citrus", "grapefruit"]
+        },
         {
           "id": "south-africa",
           "label": "South Africa",
-          "products": ["orange", "apple", "kiwi"]
+          "products": [
+            "citrus",
+            "red-beauty-pear",
+            "green-pear",
+            "plum",
+            "packham-pear",
+            "mandarin",
+            "apple",
+            "green-apple",
+            "gala-apple"
+          ]
         },
         {
           "id": "france",
           "label": "France",
-          "products": ["apple", "cherry", "apricot"]
+          "products": ["apple", "gala-apple"]
         }
       ]
     },
@@ -152,50 +665,132 @@
       "label": "Indian",
       "countries": [
         {
-          "id": "kashmir",
-          "label": "Kashmir",
-          "products": ["apple", "cherry", "apricot"]
-        },
-        {
-          "id": "himachal",
-          "label": "Himachal",
-          "products": ["apple", "cherry"]
-        },
-        {
           "id": "maharashtra",
           "label": "Maharashtra",
-          "products": ["orange"]
-        },
-        {
-          "id": "tamil-nadu",
-          "label": "Tamil Nadu",
-          "products": ["orange"]
+          "products": [
+            "anar",
+            "orange",
+            "white-guava",
+            "pink-guava",
+            "red-guava",
+            "golden-custard-apple",
+            "seedless-black-grape",
+            "seedless-white-grape",
+            "apple-ber",
+            "red-dragon-fruit",
+            "strawberry"
+          ]
         },
         {
           "id": "karnataka",
           "label": "Karnataka",
-          "products": ["orange", "apple"]
+          "products": [
+            "guava",
+            "morris-banana",
+            "anar",
+            "red-dragon-fruit",
+            "mango",
+            "watermelon-kiran",
+            "apple-ber",
+            "black-grape",
+            "dilkhush-grape",
+            "red-globe-grape",
+            "seedless-black-grape",
+            "seedless-white-grape",
+            "kodagu-orange",
+            "mosambi",
+            "sapota",
+            "black-plum",
+            "papaya",
+            "shamam",
+            "avocado",
+            "yellow-watermelon"
+          ]
         },
-        { "id": "kerala", "label": "Kerala", "products": ["orange"] },
         {
-          "id": "andhra-pradesh",
-          "label": "Andhra Pradesh",
-          "products": ["orange"]
+          "id": "tamil-nadu",
+          "label": "Tamil Nadu",
+          "products": [
+            "mango",
+            "custard-apple",
+            "morris-banana",
+            "rose-grape",
+            "watermelon-kiran",
+            "yellow-watermelon",
+            "amla",
+            "papaya",
+            "sapota",
+            "plum",
+            "avocado",
+            "sabarjilli",
+            "black-plum"
+          ]
+        },
+        {
+          "id": "kerala",
+          "label": "Kerala",
+          "products": [
+            "pineapple",
+            "rambutan",
+            "mangosteen",
+            "passion-fruit",
+            "avocado",
+            "mango",
+            "red-dragon-fruit"
+          ]
         },
         {
           "id": "gujarat",
           "label": "Gujarat",
-          "products": ["apple", "orange"]
+          "products": [
+            "dates-yellow-barhi",
+            "mango",
+            "dates-red",
+            "dates-yellow",
+            "anar"
+          ]
+        },
+        {
+          "id": "rajasthan",
+          "label": "Rajasthan",
+          "products": ["orange", "anar", "kinnow", "dates-yellow-barhi"]
         },
         {
           "id": "punjab",
           "label": "Punjab",
-          "products": ["orange", "apple"]
+          "products": ["kinnow"]
         },
         {
-          "id": "uttar-pradesh",
-          "label": "Uttar Pradesh",
-          "products": ["apple", "orange"]
+          "id": "himachal-pradesh",
+          "label": "Himachal Pradesh",
+          "products": [
+            "shimla-apple",
+            "persimmon",
+            "cherry",
+            "plum",
+            "anjeer",
+            "peach",
+            "green-pear",
+            "red-pear",
+            "green-badam"
+          ]
+        },
+        {
+          "id": "kashmir",
+          "label": "Kashmir",
+          "products": [
+            "apple",
+            "cherry",
+            "misri-cherry",
+            "kulu-delicious-apple",
+            "plum",
+            "peach"
+          ]
+        },
+        {
+          "id": "andhra-pradesh",
+          "label": "Andhra Pradesh",
+          "products": ["mango", "mosambi", "watermelon-kiran"]
         }
       ]
     }
