@@ -9,7 +9,8 @@ export const Products: CollectionConfig = {
     group: "Content",
     useAsTitle: "name",
     defaultColumns: ["name", "origin", "updatedAt"],
-    description: "A fruit. Choose these on the home page.",
+    description:
+      "A fruit. It shows on the home page and the products page under each country it is sold in.",
     hideAPIURL: true,
   },
   access: contentAccess,

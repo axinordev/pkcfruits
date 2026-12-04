@@ -127,7 +127,11 @@ export const HomePage: GlobalConfig = {
             type: "relationship",
             relationTo: "products",
             hasMany: true,
-            label: "Products to show",
+            label: "Hero fruits",
+            admin: {
+              description:
+                "The first three appear as cards in the hero. The products section below it lists every product by country.",
+            },
           },
         ],
       },
