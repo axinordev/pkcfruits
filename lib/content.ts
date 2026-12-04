@@ -196,8 +196,16 @@ function reviewsContent(
 
 export const getHomePage = cache(async () => {
   const payload = await getCMS();
-  const [home, carousel, reviews] = await Promise.all([
+  const [home, allProducts, carousel, reviews] = await Promise.all([
     payload.findGlobal({ slug: "home-page", depth: 2 }),
+    // The products section lists every product, like the products page. The
+    // products picked on the home page only choose the hero's fruit cards.
+    payload.find({
+      collection: "products",
+      limit: 500,
+      depth: 1,
+      sort: "name",
+    }),
     // Photos are in the carousel unless unticked, so items saved before the
     // option existed (no value yet) are included too.
     payload.find({
@@ -242,7 +250,7 @@ export const getHomePage = cache(async () => {
       description: home.about?.description ?? "",
       button: aboutLinkLabel(home.about?.button),
     },
-    catalog: buildCatalog(products, {
+    catalog: buildCatalog(allProducts.docs, {
       badge: home.productsSection?.badge ?? "",
       title: home.productsSection?.title ?? "",
       button: home.productsSection?.button ?? "",
