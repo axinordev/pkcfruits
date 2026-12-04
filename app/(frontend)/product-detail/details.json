@@ -67,7 +67,7 @@
         "title": "Availability",
         "body": "Cherries are a seasonal fruit. Availability follows the harvest in the country of origin and can shift slightly each year with crop conditions and supply."
       },
-      "related": ["misri-cherry", "black-plum", "apricot", "plum"]
+      "related": ["plum", "peach", "black-plum", "apricot"]
     },
     "apple": {
       "name": "Red Apple",
@@ -93,12 +93,7 @@
         "title": "Availability",
         "body": "Red apples follow the harvest season in their growing region. Peak supply is typically through autumn and winter, and availability can vary with crop quality and demand."
       },
-      "related": [
-        "pink-lady-apple",
-        "fuji-apple",
-        "queen-apple",
-        "jonaprince-apple"
-      ]
+      "related": ["misri", "gala-apple", "green-apple", "pink-lady-apple"]
     },
     "apricot": {
       "name": "Apricot",
@@ -124,7 +119,7 @@
         "title": "Availability",
         "body": "Apricots have a short seasonal window. Supply depends on the harvest in the country of origin and can vary year to year with growing conditions."
       },
-      "related": ["black-plum", "cherry", "plum", "peach"]
+      "related": ["peach", "black-plum", "cherry", "plum"]
     },
     "orange": {
       "name": "Orange",
@@ -176,12 +171,7 @@
         "title": "Availability",
         "body": "Gala Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": [
-        "queen-apple",
-        "jonaprince-apple",
-        "shimla-apple",
-        "kulu-delicious-apple"
-      ]
+      "related": ["misri", "apple", "green-apple", "pink-lady-apple"]
     },
     "green-apple": {
       "name": "Green Apple",
@@ -207,7 +197,7 @@
         "title": "Availability",
         "body": "Green Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": ["apple", "gala-apple", "pink-lady-apple", "fuji-apple"]
+      "related": ["shimla-apple", "kulu-delicious-apple", "misri", "apple"]
     },
     "pink-lady-apple": {
       "name": "Pink Lady Apple",
@@ -233,7 +223,12 @@
         "title": "Availability",
         "body": "Pink Lady Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": ["apple", "gala-apple", "green-apple", "fuji-apple"]
+      "related": [
+        "queen-apple",
+        "jonaprince-apple",
+        "shimla-apple",
+        "kulu-delicious-apple"
+      ]
     },
     "fuji-apple": {
       "name": "Fuji Apple",
@@ -259,12 +254,7 @@
         "title": "Availability",
         "body": "Fuji Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": [
-        "jonaprince-apple",
-        "shimla-apple",
-        "kulu-delicious-apple",
-        "apple"
-      ]
+      "related": ["shimla-apple", "kulu-delicious-apple", "misri", "apple"]
     },
     "queen-apple": {
       "name": "Queen Apple",
@@ -290,12 +280,7 @@
         "title": "Availability",
         "body": "Queen Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": [
-        "jonaprince-apple",
-        "shimla-apple",
-        "kulu-delicious-apple",
-        "apple"
-      ]
+      "related": ["gala-apple", "green-apple", "pink-lady-apple", "fuji-apple"]
     },
     "jonaprince-apple": {
       "name": "Jonaprince Apple",
@@ -321,7 +306,7 @@
         "title": "Availability",
         "body": "Jonaprince Apple is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": ["apple", "gala-apple", "green-apple", "pink-lady-apple"]
+      "related": ["green-apple", "pink-lady-apple", "fuji-apple", "queen-apple"]
     },
     "shimla-apple": {
       "name": "Shimla Apple",
@@ -347,12 +332,7 @@
         "title": "Availability",
         "body": "Shimla Apple is a seasonal fruit. Typically available from July to October, though the dates can shift a little each year with the weather and the crop."
       },
-      "related": [
-        "queen-apple",
-        "jonaprince-apple",
-        "kulu-delicious-apple",
-        "apple"
-      ]
+      "related": ["kulu-delicious-apple", "misri", "apple", "gala-apple"]
     },
     "kulu-delicious-apple": {
       "name": "Apple Kulu Delicious",
@@ -378,7 +358,7 @@
         "title": "Availability",
         "body": "Apple Kulu Delicious is a seasonal fruit. Typically available from August to November, though the dates can shift a little each year with the weather and the crop."
       },
-      "related": ["jonaprince-apple", "shimla-apple", "apple", "gala-apple"]
+      "related": ["queen-apple", "jonaprince-apple", "shimla-apple", "misri"]
     },
     "red-globe-grape": {
       "name": "Red Globe Grape",
@@ -683,7 +663,7 @@
         "title": "Availability",
         "body": "Plum is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": ["apricot", "peach", "misri-cherry", "black-plum"]
+      "related": ["peach", "black-plum", "cherry", "apricot"]
     },
     "peach": {
       "name": "Peach",
@@ -709,33 +689,33 @@
         "title": "Availability",
         "body": "Peach is a seasonal fruit. Typically available from May to July, though the dates can shift a little each year with the weather and the crop."
       },
-      "related": ["misri-cherry", "black-plum", "cherry", "apricot"]
+      "related": ["apricot", "plum", "black-plum", "cherry"]
     },
-    "misri-cherry": {
-      "name": "Misri Cherry",
-      "summary": "Our Misri cherries are selected for their bright red skin, firm flesh and notably sweet flavour. Misri is one of Kashmir's best-loved cherry varieties; the name means sugar candy. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
+    "misri": {
+      "name": "Misri",
+      "summary": "Our Misri are selected for their red-blushed skin, crisp bite and sugar-sweet flavour. A Kashmiri favourite, named after misri, the word for sugar candy. Sourced from trusted growers, they are graded and packed with care so they reach you fresh.",
       "origin": "Kashmir",
       "availability": {
         "label": "Seasonal",
-        "note": "( Typically available from May to June )"
+        "note": "( Depends on the harvest in each origin )"
       },
-      "bestFor": "Fresh eating & desserts",
+      "bestFor": "Fresh eating & fruit bowls",
       "hero": {
-        "src": "/cherry.png",
-        "alt": "Misri cherries",
-        "width": 1024,
-        "height": 1024
+        "src": "/products/misri.webp",
+        "alt": "Misri fruit from Kashmir",
+        "width": 896,
+        "height": 583
       },
       "benefits": {
-        "title": "Health Benefits of Misri Cherry",
-        "body": "Cherries provide vitamin C, fibre and anthocyanins, the pigments behind their red colour. Misri cherries are especially sweet, so they are best enjoyed fresh.",
+        "title": "Health Benefits of Misri",
+        "body": "Like other orchard fruits, Misri provides dietary fibre and vitamin C. Small and naturally sweet, it is best enjoyed fresh.",
         "image": null
       },
       "season": {
         "title": "Availability",
-        "body": "Misri Cherry is a seasonal fruit. Typically available from May to June, though the dates can shift a little each year with the weather and the crop."
+        "body": "Misri is a seasonal fruit. Supply follows the harvest in each growing region, so availability and origin change through the year."
       },
-      "related": ["apricot", "plum", "peach", "black-plum"]
+      "related": ["kulu-delicious-apple", "apple", "gala-apple", "green-apple"]
     },
     "black-plum": {
       "name": "Black Plums (Njaval Pazham)",
@@ -799,10 +779,10 @@
       },
       "bestFor": "Fresh eating, desserts, shakes & jams",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/strawberry.webp",
+        "alt": "Strawberries",
+        "width": 947,
+        "height": 711
       },
       "benefits": {
         "title": "Health Benefits of Strawberry",
@@ -1163,10 +1143,10 @@
       },
       "bestFor": "Fresh eating & desserts",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/yellow-dragon-fruit.webp",
+        "alt": "Yellow dragon fruit",
+        "width": 974,
+        "height": 919
       },
       "benefits": {
         "title": "Health Benefits of Yellow Dragon",
@@ -1220,10 +1200,10 @@
       },
       "bestFor": "Fresh eating & fruit platters",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/rambutan.webp",
+        "alt": "Rambutan",
+        "width": 515,
+        "height": 475
       },
       "benefits": {
         "title": "Health Benefits of Rambutan",
@@ -1525,7 +1505,7 @@
         "title": "Availability",
         "body": "Custard Apple (Sithafal) is a seasonal fruit. Typically available from August to November, though the dates can shift a little each year with the weather and the crop."
       },
-      "related": ["golden-custard-apple", "plum", "peach", "misri-cherry"]
+      "related": ["golden-custard-apple", "plum", "peach", "misri"]
     },
     "apple-ber": {
       "name": "Apple Ber",
@@ -1890,10 +1870,10 @@
       },
       "bestFor": "Fresh eating & snacking",
       "hero": {
-        "src": "/leaves.png",
-        "alt": "Green leaf",
-        "width": 1536,
-        "height": 1024
+        "src": "/products/dates-yellow.webp",
+        "alt": "Fresh yellow dates",
+        "width": 489,
+        "height": 383
       },
       "benefits": {
         "title": "Health Benefits of Dates Yellow",
